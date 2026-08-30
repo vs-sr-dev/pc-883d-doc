@@ -41,6 +41,20 @@ the zero is worth printing only next to that number.
 That is now five discs and ten pairs, and the answer has been zero on every
 pair that crosses a publisher. The tool exists to keep saying zero credibly.
 
+**The collision was checked against the other repositories rather than
+assumed.** Both of them already document their own zero-byte files, precisely:
+
+- pc-zerocomico-doc records **two** zero-byte `.bsp` files by name — chapter 09
+  ("Two of the 82 are zero bytes: `r21_MapCam.bsp` and `r24_MapCam00.bsp`") and
+  again in its leftovers;
+- pc-bloodandlace-doc records **56 of 227**, and states the share: "24.7 % of
+  its floor plans are zero bytes".
+
+Re-counting both trees from here gives 2 of 2,862 and 56 of 6,918, which is
+exactly what those repositories say. **Nothing measured in this session
+contradicts any of the four earlier ones**, and this was the one place it might
+have. No correcting commits were needed.
+
 ## The interesting near-miss, and why it missed
 
 `SWDIR.CAB` and `SWFLASH.CAB` — the Shockwave runtimes — were the one plausible
