@@ -1,0 +1,362 @@
+file            : 883/dati/menuDir7.dxr
+container at    : offset 0
+magic           : XFIR  (little-endian lengths, tags byte-reversed)
+declared length : 15321562  (file has 15321569 bytes from that offset)
+codec tag       : MV93
+imap entries    : 1   file version field: 1406
+mmap at         : offset 44
+mmap props/entry: 24 / 20 bytes
+mmap used/max   : 3020 / 3444
+
+=== Lscr chunks: 106 ===
+total bytecode bytes : 28756
+handlers, total      : 100
+largest script       : 1334 bytes
+
+literal tables self-consistent (off + 8*count == dataOff): 106 of 106
+string-literal data bytes : 2814
+
+id         bytes  hndlr  props  globs  literals  strings
+2634         236      1      0      0         2        2
+2635         164      1      0      0         1        1
+2636         304      1      0      0         0        0
+2637         154      1      0      0         0        0
+2638         186      1      0      0         0        0
+2639         154      1      0      0         0        0
+2640         172      1      0      0         0        0
+2641         218      1      0      0         0        0
+2642          92      0      0      0         0        0
+2643         152      1      0      0         0        0
+2644         156      1      0      0         0        0
+2645         192      1      0      0         1        1
+2646          92      0      0      0         0        0
+2647          92      0      0      0         0        0
+2648          92      0      0      0         0        0
+2649         698      1      0      0        18       18
+2650         156      1      0      0         0        0
+2651         154      1      0      0         0        0
+2652         512      1      0      0         6        6
+2653         154      1      0      0         0        0
+2654         154      1      0      0         0        0
+2917          92      0      0      0         0        0
+2918        1334      7      0      0        15       15
+2919         512      3      0      0         2        2
+2920          92      0      0      0         0        0
+2921          92      0      0      0         0        0
+2922          92      0      0      0         0        0
+2923          92      0      0      0         0        0
+2924          92      0      0      0         0        0
+2925          92      0      0      0         0        0
+2926          92      0      0      0         0        0
+2927          92      0      0      0         0        0
+2928          92      0      0      0         0        0
+2929          92      0      0      0         0        0
+2930         196      1      0      0         0        0
+2931        1252      2      0      0        17       17
+2932         278      1      0      0         3        3
+2933         226      1      0      0         0        0
+2934         572      1      0      0         0        0
+2935         398      1      0      0         0        0
+2936          92      0      0      0         0        0
+2937         492      4      0      0         0        0
+2938         312      1      0      0         0        0
+2939         224      1      0      0         1        1
+2940         666      3      0      0         1        1
+2941         972      3      0      0        18       18
+2942         472      2      0      0         6        6
+2943         472      2      0      0         6        6
+2944         544      2      0      0         7        6
+2945         490      2      0      0         6        6
+2946         492      2      0      0         6        6
+2947         550      2      0      0         7        6
+2948         250      1      0      0         0        0
+2949         296      1      0      0         0        0
+2950         166      1      0      0         1        1
+2951          92      0      0      0         0        0
+2952         182      1      0      0         1        1
+2953         310      1      0      0         3        3
+2954         318      1      0      0         3        3
+2955          92      0      0      0         0        0
+2956         278      1      0      0         2        2
+2957         614      1      0      0        13       13
+2958          92      0      0      0         0        0
+2959          92      0      0      0         0        0
+2960          92      0      0      0         0        0
+2961          92      0      0      0         0        0
+2962          92      0      0      0         0        0
+2963          92      0      0      0         0        0
+2964          92      0      0      0         0        0
+2965          92      0      0      0         0        0
+2966          92      0      0      0         0        0
+2967          92      0      0      0         0        0
+2968         780      3      0      0         6        6
+2969          92      0      0      0         0        0
+2970         506      1      0      0         9        9
+2971          92      0      0      0         0        0
+2972         184      1      0      0         1        1
+2973         154      1      0      0         0        0
+2974         648      1      0      0         0        0
+2975         200      1      0      0         1        1
+2976         672      1      0      0        15       15
+2977         254      1      0      0         1        1
+2978         370      1      0      0         0        0
+2979          92      0      0      0         0        0
+2980         150      1      0      0         0        0
+2981         150      1      0      0         0        0
+2982         166      1      0      0         0        0
+2983         284      1      0      0         0        0
+2984         254      1      0      0         0        0
+2985         196      1      0      0         0        0
+2986         168      1      0      0         1        1
+2987         164      1      0      0         1        1
+2988         296      1      0      0         2        2
+2989         800      2      0      0         8        8
+2990         192      1      0      0         1        1
+2991         344      1      0      0         0        0
+2992         156      1      0      0         0        0
+2993         166      1      0      0         1        1
+2994         174      1      0      0         0        0
+2995         252      1      0      0         0        0
+2996         244      1      0      0         2        2
+2997         274      1      0      0         1        1
+2998         156      1      0      0         0        0
+2999         290      1      0      0         2        2
+3000         156      1      0      0         0        0
+3001         320      1      0      0         0        0
+
+=== literal pools ===
+--- Lscr 2634 (2 literals)
+    X11-111111-1111111111
+    slot
+--- Lscr 2635 (1 literals)
+    foto
+--- Lscr 2645 (1 literals)
+    ric
+--- Lscr 2649 (18 literals)
+    \
+    :
+    H883D1.Mov
+    H883D2.mov
+    H883D3.mov
+    HIntro.mov
+    Hfoto.mov
+    Hpuls.mov
+    Hexit.mov
+    883D1
+    883D2
+    883D3
+    Hintro
+    Hfoto
+    Hpuls
+    Hquit
+    video
+    video
+--- Lscr 2652 (6 literals)
+    http://www.energybank.it
+    http://www.883.com
+    X00-000000-0000000000
+    notte
+    FileIO
+    X00-000000-0000000000
+--- Lscr 2918 (15 literals)
+    ,
+    ,
+    ,
+    error
+    QTVRPanorama
+    QTVRPanorama
+    :
+    
+    
+    MouseOverHandler Check
+    RolloverHotSpotHandler Check
+    MouseDownHandler Check
+    PanZoomStartHandler Check
+    MouseStillDownHandler Check
+    NodeLeaveHandler Check
+--- Lscr 2919 (2 literals)
+    swing
+    normal
+--- Lscr 2931 (17 literals)
+    true
+    true
+    jump
+    Current Node ID
+    stil
+    Current Hot Spot ID
+    navg
+    misc
+    Current Hot Spot ID
+    undf
+    Current Hot Spot ID
+    pan 
+    Current Hot Spot ID
+    :
+    invisible
+    Object From Pano
+    visible
+--- Lscr 2932 (3 literals)
+    Current Node Id
+    Cambio
+    ITA
+--- Lscr 2939 (1 literals)
+    realVR
+--- Lscr 2940 (1 literals)
+    script display
+--- Lscr 2941 (18 literals)
+    \
+    :
+    fileName
+    The QuickTime VR movie '
+    ' has been opened. It is currently using
+    k of RAM.
+    
+    
+    To see the movie go to the next section: 'Display'
+    Movie Info
+    The QuickTime VR movie '
+    ' could not be opened.
+    
+    
+    Make sure the pathname is correct and the movie is a valid QTVR movie. If that still doesn't work try resaving it in QTVRPlayer.
+    Movie Info
+     
+    Movie Info
+--- Lscr 2942 (6 literals)
+    Script
+    Camera
+    vfov
+    Camera
+    vfov
+    Script
+--- Lscr 2943 (6 literals)
+    Script
+    Camera
+    vfov
+    Camera
+    vfov
+    Script
+--- Lscr 2944 (6 literals)
+    Script
+    Camera
+    orientation
+    Camera
+    orientation
+    Script
+--- Lscr 2945 (6 literals)
+    Script
+    Camera
+    orientation
+    Camera
+    orientation
+    Script
+--- Lscr 2946 (6 literals)
+    Script
+    Camera
+    orientation
+    Camera
+    orientation
+    Script
+--- Lscr 2947 (6 literals)
+    Script
+    Camera
+    orientation
+    Camera
+    orientation
+    Script
+--- Lscr 2950 (1 literals)
+    Menu
+--- Lscr 2952 (1 literals)
+    Ric
+--- Lscr 2953 (3 literals)
+    camera
+    Menu
+    Monaco
+--- Lscr 2954 (3 literals)
+    camera
+    tokyo
+    menu
+--- Lscr 2956 (2 literals)
+    camera
+    Monaco
+--- Lscr 2957 (13 literals)
+    Telefono
+    Lab1
+    Telefono
+    Lab1
+    Lab2
+    EKG
+    Muletto
+    Pompa
+    Tagliere
+    Pompa2
+    EKG
+    Muletto
+    Muletto2
+--- Lscr 2968 (6 literals)
+    RealVRXtra
+    Map
+    Map
+    texCoords
+    Map
+    texCoords
+--- Lscr 2970 (9 literals)
+    play
+    slot
+    pn
+    Intervista
+    slot
+    pn
+    video
+    slot
+    pn
+--- Lscr 2972 (1 literals)
+    esci
+--- Lscr 2975 (1 literals)
+    ric
+--- Lscr 2976 (15 literals)
+    camera
+    Tokyo
+    NX
+    Menu
+    Tokyo
+    Tokyo
+    fine
+    menu
+    menu
+    
+    NX
+    Monaco
+    Menu
+    menu
+    NX
+--- Lscr 2977 (1 literals)
+    motorb1
+--- Lscr 2986 (1 literals)
+    tiscali
+--- Lscr 2987 (1 literals)
+    Ric
+--- Lscr 2988 (2 literals)
+    http://www.883d.com
+    install\883d.exe
+--- Lscr 2989 (8 literals)
+    FileIO
+    pref883CD.txt
+    X00-000000-0000000000
+    X00-000000-0000000000
+    X00-000000-0000000000
+    11
+    111111
+    1111111111
+--- Lscr 2990 (1 literals)
+    ric
+--- Lscr 2993 (1 literals)
+    883d
+--- Lscr 2996 (2 literals)
+    vr.exe
+    Vrmac
+--- Lscr 2997 (1 literals)
+    menu
+--- Lscr 2999 (2 literals)
+    install\cdsetup.exe
+    install:ie45.sea

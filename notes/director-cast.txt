@@ -1,0 +1,92 @@
+######## 883/dati/SLOT.DXR
+=== cast members (CASt chunks: 290) ===
+type               count
+bitmap               158
+script                69
+xtra                  27
+field                  9
+shape                  8
+sound                  8
+button                 6
+filmLoop               5
+
+cross-check against the chunk census (these must be equal):
+    bitmap   cast members 158   vs BITD chunks 158     agree
+    sound    cast members 8     vs sndS chunks 8       agree
+    palette  cast members 0     vs CLUT chunks 0       agree
+
+CAS* chunk 3286: 366 slots, 225 filled, ids 6..3285
+CAS* chunk 3527: 65 slots, 65 filled, ids 25..2803
+
+######## 883/dati/VRMAC.DXR
+=== cast members (CASt chunks: 77) ===
+type               count
+bitmap                42
+script                21
+xtra                   6
+button                 4
+shape                  2
+field                  1
+sound                  1
+
+cross-check against the chunk census (these must be equal):
+    bitmap   cast members 42    vs BITD chunks 42      agree
+    sound    cast members 1     vs sndS chunks 1       agree
+    palette  cast members 0     vs CLUT chunks 0       agree
+
+CAS* chunk 608: 127 slots, 77 filled, ids 4..607
+
+######## 883/dati/menuDir7.dxr
+=== cast members (CASt chunks: 337) ===
+type               count
+bitmap               230
+script                78
+xtra                  12
+filmLoop               7
+shape                  6
+sound                  3
+palette                1
+
+cross-check against the chunk census (these must be equal):
+    bitmap   cast members 230   vs BITD chunks 230     agree
+    sound    cast members 3     vs sndS chunks 3       agree
+    palette  cast members 1     vs CLUT chunks 1       agree
+
+CAS* chunk 2628: 417 slots, 271 filled, ids 28..2627
+CAS* chunk 2911: 85 slots, 66 filled, ids 48..2495
+
+######## 883/883.exe
+=== cast members (CASt chunks: 23) ===
+type               count
+script                11
+shape                  5
+xtra                   3
+button                 3
+bitmap                 1
+
+cross-check against the chunk census (these must be equal):
+    bitmap   cast members 1     vs BITD chunks 1       agree
+    sound    cast members 0     vs sndS chunks 0       agree
+    palette  cast members 0     vs CLUT chunks 0       agree
+
+CAS* chunk 125: 23 slots, 23 filled, ids 10..124
+
+######## 883/dati/VR.EXE
+=== cast members (CASt chunks: 77) ===
+type               count
+bitmap                42
+script                21
+xtra                   5
+button                 4
+shape                  2
+field                  1
+richText               1
+sound                  1
+
+cross-check against the chunk census (these must be equal):
+    bitmap   cast members 42    vs BITD chunks 42      agree
+    sound    cast members 1     vs sndS chunks 1       agree
+    palette  cast members 0     vs CLUT chunks 0       agree
+
+CAS* chunk 14: 127 slots, 77 filled, ids 4..607
+

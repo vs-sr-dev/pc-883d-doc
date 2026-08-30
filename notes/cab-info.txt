@@ -1,0 +1,765 @@
+### ADVAUTH.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/ADVAUTH.CAB
+========================================================================
+  file size on disc          78092
+  cbCabinet (header says)    73100   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      7
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     7644
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 8c 1d 01 00 80 13 00 00 00 00 00 00 00 00 00 00
+### AOLSUPP.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/AOLSUPP.CAB
+========================================================================
+  file size on disc          172073
+  cbCabinet (header says)    167081   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      8
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     7898
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 a9 8c 02 00 80 13 00 00 00 00 00 00 00 00 00 00
+### AXA.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/AXA.CAB
+========================================================================
+  file size on disc          625136
+  cbCabinet (header says)    620216   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      7
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     6773
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 b8 76 09 00 38 13 00 00 00 00 00 00 00 00 00 00
+### AXA2.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/AXA2.CAB
+========================================================================
+  file size on disc          83313
+  cbCabinet (header says)    78105   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      2
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     1267
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 19 31 01 00 58 14 00 00 00 00 00 00 00 00 00 00
+### AXA3.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/AXA3.CAB
+========================================================================
+  file size on disc          219173
+  cbCabinet (header says)    214253   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      3
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     3002
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 ed 44 03 00 38 13 00 00 00 00 00 00 00 00 00 00
+### BRANDING.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/BRANDING.CAB
+========================================================================
+  file size on disc          717079
+  cbCabinet (header says)    717079   matches
+  version                    1.3
+  folders                    4
+  files                      642
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     0
+  cabinet number in set      0
+  offset of file table       6216
+  reserved sizes             header 6144, folder 0, data 0
+  header reserved bytes      00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+### DXDDEX.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/DXDDEX.CAB
+========================================================================
+  file size on disc          35993
+  cbCabinet (header says)    30857   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      3
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     3480
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 89 78 00 00 10 14 00 00 00 00 00 00 00 00 00 00
+### DXMINI.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/DXMINI.CAB
+========================================================================
+  file size on disc          339279
+  cbCabinet (header says)    332223   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      11
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     10842
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 bf 11 05 00 90 1b 00 00 00 00 00 00 00 00 00 00
+### FONTCORE.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/FONTCORE.CAB
+========================================================================
+  file size on disc          763365
+  cbCabinet (header says)    758189   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      12
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     13495
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 ad 91 0b 00 38 14 00 00 00 00 00 00 00 00 00 00
+### FONTSUP.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/FONTSUP.CAB
+========================================================================
+  file size on disc          642684
+  cbCabinet (header says)    637492   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      12
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     13499
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 34 ba 09 00 48 14 00 00 00 00 00 00 00 00 00 00
+### GSETUP95.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/GSETUP95.CAB
+========================================================================
+  file size on disc          286231
+  cbCabinet (header says)    281239   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      11
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     12566
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 97 4a 04 00 80 13 00 00 00 00 00 00 00 00 00 00
+### GSETUPNT.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/GSETUPNT.CAB
+========================================================================
+  file size on disc          261164
+  cbCabinet (header says)    256172   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      8
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     9453
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 ac e8 03 00 80 13 00 00 00 00 00 00 00 00 00 00
+### HELPCONT.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/HELPCONT.CAB
+========================================================================
+  file size on disc          280780
+  cbCabinet (header says)    275788   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      15
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     16918
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 4c 35 04 00 80 13 00 00 00 00 00 00 00 00 00 00
+### HHUPD.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/HHUPD.CAB
+========================================================================
+  file size on disc          363099
+  cbCabinet (header says)    357931   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      5
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     4517
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 2b 76 05 00 30 14 00 00 00 00 00 00 00 00 00 00
+### ICW.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/ICW.CAB
+========================================================================
+  file size on disc          456127
+  cbCabinet (header says)    451247   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      35
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     33883
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 af e2 06 00 10 13 00 00 00 00 00 00 00 00 00 00
+### IE4MFC40.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/IE4MFC40.CAB
+========================================================================
+  file size on disc          528084
+  cbCabinet (header says)    522876   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      4
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     2838
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 7c fa 07 00 58 14 00 00 00 00 00 00 00 00 00 00
+### IECIF.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/IECIF.CAB
+========================================================================
+  file size on disc          16544
+  cbCabinet (header says)    16544   matches
+  version                    1.3
+  folders                    1
+  files                      1
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     799
+  cabinet number in set      0
+  offset of file table       6192
+  reserved sizes             header 6144, folder 0, data 0
+  header reserved bytes      00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+### IEDATA.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/IEDATA.CAB
+========================================================================
+  file size on disc          72338
+  cbCabinet (header says)    67346   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      4
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     3696
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 12 07 01 00 80 13 00 00 00 00 00 00 00 00 00 00
+### IEDATAJA.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/IEDATAJA.CAB
+========================================================================
+  file size on disc          8371
+  cbCabinet (header says)    3379   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      2
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     1713
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 33 0d 00 00 80 13 00 00 00 00 00 00 00 00 00 00
+### IEJAVA.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/IEJAVA.CAB
+========================================================================
+  file size on disc          23448
+  cbCabinet (header says)    18240   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      43
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     0
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 40 47 00 00 58 14 00 00 00 00 00 00 00 00 00 00
+### IELPKAD.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/IELPKAD.CAB
+========================================================================
+  file size on disc          122394
+  cbCabinet (header says)    117210   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      2
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     1446
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 da c9 01 00 40 14 00 00 00 00 00 00 00 00 00 00
+### IENT_S1.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/IENT_S1.CAB
+========================================================================
+  file size on disc          1256727
+  cbCabinet (header says)    1251735   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      1
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     692
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 97 19 13 00 80 13 00 00 00 00 00 00 00 00 00 00
+### IENT_S2.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/IENT_S2.CAB
+========================================================================
+  file size on disc          1456455
+  cbCabinet (header says)    1451463   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      1
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     693
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 c7 25 16 00 80 13 00 00 00 00 00 00 00 00 00 00
+### IENT_S3.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/IENT_S3.CAB
+========================================================================
+  file size on disc          1456455
+  cbCabinet (header says)    1451463   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      1
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     694
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 c7 25 16 00 80 13 00 00 00 00 00 00 00 00 00 00
+### IENT_S4.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/IENT_S4.CAB
+========================================================================
+  file size on disc          1456455
+  cbCabinet (header says)    1451463   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      1
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     695
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 c7 25 16 00 80 13 00 00 00 00 00 00 00 00 00 00
+### IENT_S5.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/IENT_S5.CAB
+========================================================================
+  file size on disc          31172
+  cbCabinet (header says)    26180   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      1
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     696
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 44 66 00 00 80 13 00 00 00 00 00 00 00 00 00 00
+### IE_EXTRA.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/IE_EXTRA.CAB
+========================================================================
+  file size on disc          210372
+  cbCabinet (header says)    205380   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      7
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     7954
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 44 22 03 00 80 13 00 00 00 00 00 00 00 00 00 00
+### IE_S1.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/IE_S1.CAB
+========================================================================
+  file size on disc          1509709
+  cbCabinet (header says)    1504717   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      1
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     530
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 cd f5 16 00 80 13 00 00 00 00 00 00 00 00 00 00
+### IE_S2.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/IE_S2.CAB
+========================================================================
+  file size on disc          1456453
+  cbCabinet (header says)    1451461   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      1
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     531
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 c5 25 16 00 80 13 00 00 00 00 00 00 00 00 00 00
+### IE_S3.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/IE_S3.CAB
+========================================================================
+  file size on disc          1456453
+  cbCabinet (header says)    1451461   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      1
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     532
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 c5 25 16 00 80 13 00 00 00 00 00 00 00 00 00 00
+### IE_S4.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/IE_S4.CAB
+========================================================================
+  file size on disc          1230683
+  cbCabinet (header says)    1225691   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      1
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     533
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 db b3 12 00 80 13 00 00 00 00 00 00 00 00 00 00
+### MAILNEWS.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/MAILNEWS.CAB
+========================================================================
+  file size on disc          1477669
+  cbCabinet (header says)    1472717   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      53
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     52444
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 cd 78 16 00 58 13 00 00 00 00 00 00 00 00 00 00
+### MDAC_IE5.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/MDAC_IE5.CAB
+========================================================================
+  file size on disc          2322361
+  cbCabinet (header says)    2317433   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      96
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     39120
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 79 5c 23 00 40 13 00 00 00 00 00 00 00 00 00 00
+### MOBILE95.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/MOBILE95.CAB
+========================================================================
+  file size on disc          411655
+  cbCabinet (header says)    406663   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      19
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     20422
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 87 34 06 00 80 13 00 00 00 00 00 00 00 00 00 00
+### MOBILENT.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/MOBILENT.CAB
+========================================================================
+  file size on disc          387769
+  cbCabinet (header says)    382777   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      17
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     18411
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 39 d7 05 00 80 13 00 00 00 00 00 00 00 00 00 00
+### MPCDCS.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/MPCDCS.CAB
+========================================================================
+  file size on disc          406337
+  cbCabinet (header says)    401161   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      6
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     5408
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 09 1f 06 00 38 14 00 00 00 00 00 00 00 00 00 00
+### MPLAYER2.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/MPLAYER2.CAB
+========================================================================
+  file size on disc          1166020
+  cbCabinet (header says)    1161092   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      26
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     27015
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 84 b7 11 00 40 13 00 00 00 00 00 00 00 00 00 00
+### MSN_AUTH.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/MSN_AUTH.CAB
+========================================================================
+  file size on disc          52427
+  cbCabinet (header says)    47435   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      4
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     3657
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 4b b9 00 00 80 13 00 00 00 00 00 00 00 00 00 00
+### SETUPNT.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/SETUPNT.CAB
+========================================================================
+  file size on disc          744614
+  cbCabinet (header says)    739622   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      25
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     24620
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 26 49 0b 00 80 13 00 00 00 00 00 00 00 00 00 00
+### SETUPW95.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/SETUPW95.CAB
+========================================================================
+  file size on disc          925172
+  cbCabinet (header says)    920180   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      33
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     33751
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 74 0a 0e 00 80 13 00 00 00 00 00 00 00 00 00 00
+### SWDIR.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/SWDIR.CAB
+========================================================================
+  file size on disc          1480503
+  cbCabinet (header says)    1475359   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      19
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     19037
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 1f 83 16 00 18 14 00 00 00 00 00 00 00 00 00 00
+### SWFLASH.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/SWFLASH.CAB
+========================================================================
+  file size on disc          110433
+  cbCabinet (header says)    105273   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      2
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     2195
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 39 9b 01 00 28 14 00 00 00 00 00 00 00 00 00 00
+### TS95.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/TS95.CAB
+========================================================================
+  file size on disc          160659
+  cbCabinet (header says)    155731   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      10
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     10093
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 53 60 02 00 40 13 00 00 00 00 00 00 00 00 00 00
+### TSNT.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/TSNT.CAB
+========================================================================
+  file size on disc          163772
+  cbCabinet (header says)    158844   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      7
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     7285
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 7c 6c 02 00 40 13 00 00 00 00 00 00 00 00 00 00
+### VBSCRIPT.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/VBSCRIPT.CAB
+========================================================================
+  file size on disc          347033
+  cbCabinet (header says)    342041   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      10
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     10957
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 19 38 05 00 80 13 00 00 00 00 00 00 00 00 00 00
+### VGX.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/VGX.CAB
+========================================================================
+  file size on disc          742446
+  cbCabinet (header says)    737270   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      2
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     1407
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 f6 3f 0b 00 38 14 00 00 00 00 00 00 00 00 00 00
+### VMX86_01.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/VMX86_01.CAB
+========================================================================
+  file size on disc          2001413
+  cbCabinet (header says)    1994869   ** DISAGREES **
+  version                    1.3
+  folders                    2
+  files                      8
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     8504
+  cabinet number in set      0
+  offset of file table       76
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 75 70 1e 00 90 19 00 00 00 00 00 00 00 00 00 00
+### VMX86_02.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/VMX86_02.CAB
+========================================================================
+  file size on disc          2558804
+  cbCabinet (header says)    2552260   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      1
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     1169
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 c4 f1 26 00 90 19 00 00 00 00 00 00 00 00 00 00
+### WAB.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/WAB.CAB
+========================================================================
+  file size on disc          520860
+  cbCabinet (header says)    515908   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      23
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     23830
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 44 df 07 00 58 13 00 00 00 00 00 00 00 00 00 00
+### WEBFLDRS.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/WEBFLDRS.CAB
+========================================================================
+  file size on disc          1206017
+  cbCabinet (header says)    1201025   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      13
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     12691
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 81 53 12 00 80 13 00 00 00 00 00 00 00 00 00 00
+### WPIE5X86.CAB
+========================================================================
+CABINET  883/dati/install/win32/it/WPIE5X86.CAB
+========================================================================
+  file size on disc          379160
+  cbCabinet (header says)    374216   ** DISAGREES **
+  version                    1.3
+  folders                    1
+  files                      14
+  flags                      0x0004  RESERVE_PRESENT
+  set id                     14237
+  cabinet number in set      0
+  offset of file table       68
+  reserved sizes             header 20, folder 0, data 0
+  header reserved bytes      00 00 10 00 c8 b5 05 00 50 13 00 00 00 00 00 00 00 00 00 00

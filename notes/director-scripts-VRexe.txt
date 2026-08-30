@@ -1,0 +1,136 @@
+embedded Director containers found: 1
+    [0] offset 1695717      magic XFIR codec 39VM
+
+file            : 883/dati/VR.EXE
+container at    : offset 1695717
+magic           : XFIR  (little-endian lengths, tags byte-reversed)
+declared length : 939072  (file has 939084 bytes from that offset)
+codec tag       : MV93
+imap entries    : 1   file version field: 1223
+mmap at         : offset 1695761
+mmap props/entry: 24 / 20 bytes
+mmap used/max   : 1002 / 1021
+
+=== Lscr chunks: 25 ===
+total bytecode bytes : 7760
+handlers, total      : 31
+largest script       : 710 bytes
+
+literal tables self-consistent (off + 8*count == dataOff): 25 of 25
+string-literal data bytes : 890
+
+id         bytes  hndlr  props  globs  literals  strings
+9            408      1      0      0         5        4
+53           178      1      0      0         0        0
+71           264      1      0      0         1        1
+88           242      1      0      0         1        1
+109          400      1      0      0         5        4
+119          202      1      0      0         1        1
+147          316      1      0      0         4        4
+154          228      1      0      0         3        3
+155          228      1      0      0         3        3
+164          262      1      0      0         1        1
+178          316      1      0      0         4        4
+179          242      1      0      0         1        1
+184          322      1      0      0         4        4
+185          710      6      0      0         7        7
+211          168      1      0      0         0        0
+262          366      1      0      0         5        4
+271          600      1      0      0         7        7
+274          276      2      0      0         0        0
+278          264      1      0      0         1        1
+279          354      1      0      0         4        4
+285          202      1      0      0         0        0
+304          236      1      0      0         1        1
+315          376      1      0      0         5        4
+341          248      1      0      0         3        3
+355          352      1      0      0         4        4
+
+=== literal pools ===
+--- Lscr 9 (4 literals)
+    Camera
+    orientation
+    Camera
+    orientation
+--- Lscr 71 (1 literals)
+    camera
+--- Lscr 88 (1 literals)
+    camera
+--- Lscr 109 (4 literals)
+    Camera
+    orientation
+    Camera
+    orientation
+--- Lscr 119 (1 literals)
+    camera
+--- Lscr 147 (4 literals)
+    Camera
+    orientation
+    Camera
+    orientation
+--- Lscr 154 (3 literals)
+    ShowWorldIMob
+    clickPt
+    0,0
+--- Lscr 155 (3 literals)
+    HideWorldIMob
+    clickPt
+    0,0
+--- Lscr 164 (1 literals)
+    camera
+--- Lscr 178 (4 literals)
+    Camera
+    orientation
+    Camera
+    orientation
+--- Lscr 179 (1 literals)
+    camera
+--- Lscr 184 (4 literals)
+    Yaw
+    lizard text
+    
+    lizard text
+--- Lscr 185 (7 literals)
+    RealVRXtra
+    Camera
+    orientation
+    Camera
+    orientation
+    MouseOverLizardScript
+    data
+--- Lscr 262 (4 literals)
+    Camera
+    vfov
+    Camera
+    vfov
+--- Lscr 271 (7 literals)
+    Camera
+    vfov
+    Camera
+    vfov
+    
+    Camera
+    vfov
+--- Lscr 278 (1 literals)
+    camera
+--- Lscr 279 (4 literals)
+    Camera
+    orientation
+    Camera
+    orientation
+--- Lscr 304 (1 literals)
+    camera
+--- Lscr 315 (4 literals)
+    Camera
+    vfov
+    Camera
+    vfov
+--- Lscr 341 (3 literals)
+    Camera
+    vfov
+    45.84
+--- Lscr 355 (4 literals)
+    Camera
+    orientation
+    Camera
+    orientation

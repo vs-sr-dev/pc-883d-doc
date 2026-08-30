@@ -1,0 +1,82 @@
+file            : 883/PICTURES/JACKET01.00J
+size            : 123673 bytes
+SOF             : SOF0  baseline DCT, Huffman
+dimensions      : 800 x 600   (aspect 1.3333)
+precision       : 8 bits
+components      : 3   id1=2x2/q0 id2=1x1/q1 id3=1x1/q1
+subsampling     : 4:2:0
+APP0 JFIF       : version 1.01, units 1 (pixels per inch), density 72x72, thumb 0x0
+other APPn      : none
+COM comment     : b'AppleMark\n'
+tables/scans    : DQT 1, DHT 1, SOS 1
+marker sequence : SOI APP0 COM DQT DHT SOF0 SOS EOI
+
+file            : 883/dati/Vrmedia/Monaco01.JPG
+size            : 408555 bytes
+SOF             : SOF0  baseline DCT, Huffman
+dimensions      : 2000 x 1000   (aspect 2.0000)
+precision       : 8 bits
+components      : 3   id1=1x1/q0 id2=1x1/q1 id3=1x1/q1
+subsampling     : 4:4:4
+APP0 JFIF       : version 1.02, units 1 (pixels per inch), density 72x72, thumb 0x0
+other APPn      : APP13, APP14
+    APP14 head  : b'Adobe\x00d\x00\x00\x00\x00\x01'
+COM comment     : b'File written by Adobe Photoshop\xa8 4.0\x00'
+tables/scans    : DQT 1, DHT 1, SOS 1
+marker sequence : SOI APP0 APP13 COM APP14 DQT SOF0 DRI DHT SOS EOI
+
+file            : 883/dati/Vrmedia/Monaco05.JPG
+size            : 365415 bytes
+SOF             : SOF0  baseline DCT, Huffman
+dimensions      : 2000 x 1000   (aspect 2.0000)
+precision       : 8 bits
+components      : 3   id1=1x1/q0 id2=1x1/q1 id3=1x1/q1
+subsampling     : 4:4:4
+APP0 JFIF       : version 1.02, units 1 (pixels per inch), density 72x72, thumb 0x0
+other APPn      : APP13, APP14
+    APP14 head  : b'Adobe\x00d\x00\x00\x00\x00\x01'
+COM comment     : b'File written by Adobe Photoshop\xa8 4.0\x00'
+tables/scans    : DQT 1, DHT 1, SOS 1
+marker sequence : SOI APP0 APP13 COM APP14 DQT SOF0 DRI DHT SOS EOI
+
+file            : 883/dati/Vrmedia/Monaco06.JPG
+size            : 480100 bytes
+SOF             : SOF0  baseline DCT, Huffman
+dimensions      : 2000 x 1000   (aspect 2.0000)
+precision       : 8 bits
+components      : 3   id1=1x1/q0 id2=1x1/q1 id3=1x1/q1
+subsampling     : 4:4:4
+APP0 JFIF       : version 1.02, units 1 (pixels per inch), density 72x72, thumb 0x0
+other APPn      : APP13, APP14
+    APP14 head  : b'Adobe\x00d\x00\x00\x00\x00\x01'
+COM comment     : b'File written by Adobe Photoshop\xa8 4.0\x00'
+tables/scans    : DQT 1, DHT 1, SOS 1
+marker sequence : SOI APP0 APP13 COM APP14 DQT SOF0 DRI DHT SOS EOI
+
+file            : 883/dati/Vrmedia/monaco07.JPG
+size            : 457140 bytes
+SOF             : SOF0  baseline DCT, Huffman
+dimensions      : 2000 x 1000   (aspect 2.0000)
+precision       : 8 bits
+components      : 3   id1=1x1/q0 id2=1x1/q1 id3=1x1/q1
+subsampling     : 4:4:4
+APP0 JFIF       : version 1.02, units 1 (pixels per inch), density 72x72, thumb 0x0
+other APPn      : APP13, APP14
+    APP14 head  : b'Adobe\x00d\x00\x00\x00\x00\x01'
+COM comment     : b'File written by Adobe Photoshop\xa8 4.0\x00'
+tables/scans    : DQT 1, DHT 1, SOS 1
+marker sequence : SOI APP0 APP13 COM APP14 DQT SOF0 DRI DHT SOS EOI
+
+file            : 883/dati/Vrmedia/monaco08.JPG
+size            : 423081 bytes
+SOF             : SOF0  baseline DCT, Huffman
+dimensions      : 2000 x 1000   (aspect 2.0000)
+precision       : 8 bits
+components      : 3   id1=1x1/q0 id2=1x1/q1 id3=1x1/q1
+subsampling     : 4:4:4
+APP0 JFIF       : version 1.02, units 1 (pixels per inch), density 72x72, thumb 0x0
+other APPn      : APP13, APP14
+    APP14 head  : b'Adobe\x00d\x00\x00\x00\x00\x01'
+COM comment     : b'File written by Adobe Photoshop\xa8 4.0\x00'
+tables/scans    : DQT 1, DHT 1, SOS 1
+marker sequence : SOI APP0 APP13 COM APP14 DQT SOF0 DRI DHT SOS EOI

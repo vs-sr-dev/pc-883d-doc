@@ -1,0 +1,75 @@
+D:/Homebrew7/pc-883d-doc/883                                142 files,    139 distinct,    222271591 bytes
+D:/Homebrew7/pc-zerocomico-doc/_work/iso                   2862 files,   2371 distinct,    502623549 bytes
+D:/Homebrew7/pc-bloodandlace-doc/_work/iso                 6918 files,   5528 distinct,    510213970 bytes
+D:/Homebrew7/pc-lucignolo-doc/_work/game                   2440 files,   2419 distinct,   1411108085 bytes
+D:/Homebrew7/pc-grandefratello-doc/_work/extract             20 files,     20 distinct,    255955451 bytes
+
+-- 883  vs  iso
+   files hashing the same on both   1
+      AUTORUN.INF                              == r21_MapCam.bsp
+
+-- 883  vs  iso
+   files hashing the same on both   1
+      AUTORUN.INF                              == room1_3acam.bsp
+
+-- 883  vs  game
+   files hashing the same on both   0
+
+-- 883  vs  extract
+   files hashing the same on both   0
+
+-- iso  vs  iso
+   files hashing the same on both   37
+      fascio.tga                               == fascio.tga
+      camera.tga                               == camera.tga
+      puntator.p3d                             == puntator.p3d
+      paginei.tga                              == pagina.tga
+      puntator.anj                             == puntator.anj
+      fascio01.tga                             == fascio01.tga
+      BRACE.TGA                                == brace.tga
+      raggio.tga                               == fakevo01.tga
+      obj.tga                                  == obj.tga
+      instmsia.exe                             == instmsia.exe
+      Iface.p3d                                == IFACE.P3D
+      iv5setup.exe                             == iv5setup.exe
+      R51pos.p3d                               == R51pos.p3d
+      luce.tga                                 == luce.tga
+      LUCI01.TGA                               == LUCI01.TGA
+      METAL2.TGA                               == METAL2.TGA
+      Fascia.anj                               == FASCIA.ANJ
+      FASCIO02.TGA                             == fascio02.tga
+      blood01.tga                              == blood01.tga
+      setup.exe                                == setup.exe
+      SILVER.TGA                               == SILVER.TGA
+      OPZIONI.tga                              == OPZIONI.tga
+      spot.tga                                 == spot.tga
+      instmsiw.exe                             == instmsiw.exe
+      Ifacelc.p3d                              == IFACELC.P3D
+      Iface.anj                                == IFACE.ANJ
+      fmod.dll                                 == fmod.dll
+      R12pos.p3d                               == R12pos.p3d
+      BORD05.TGA                               == BORD01.TGA
+      Ifacelc.anj                              == IFACELC.ANJ
+      omni.tga                                 == omni.tga
+      Fascia.p3d                               == FASCIA.P3D
+      lago.flc                                 == acqua.FLC
+      r21_MapCam.bsp                           == room1_3acam.bsp
+      puntator.mat                             == puntator.mat
+      flare_01.tga                             == flare_01.tga
+      iface.mat                                == iface.mat
+
+-- iso  vs  game
+   files hashing the same on both   0
+
+-- iso  vs  extract
+   files hashing the same on both   0
+
+-- iso  vs  game
+   files hashing the same on both   0
+
+-- iso  vs  extract
+   files hashing the same on both   0
+
+-- game  vs  extract
+   files hashing the same on both   0
+

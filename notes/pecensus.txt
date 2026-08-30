@@ -1,0 +1,60 @@
+path                                              fmt      bytes  linker COFF (UTC)          mtime (local)       CompanyName / module
+---------------------------------------------- ------ ---------- ------- ------------------- ------------------- ------------------------------
+dati/install/883d.exe                            NE16    3811012    5.60 -                   1998-09-24 15:04:22 STUB.exe
+dati/install/cdsetup.exe                         NE16      11680    5.60 -                   1998-03-11 16:54:26 IESETUP.exe
+dati/install/qtime30.exe                         PE32    7198006    4.20 1996-08-01 20:38:18 1998-01-14 14:33:38 
+dati/xtras/RVRPLAY.X32                           PE32    1069056    3.10 1996-10-09 03:24:50 1996-10-08 22:41:22 
+dati/install/win32/it/VRML2C.EXE                 PE32    3294464    6.00 1997-07-15 11:48:12 1998-09-08 20:40:02 Microsoft Corporation
+dati/install/win32/it/bin/welc.exe               PE32      11200    6.00 1997-09-12 12:03:12 1998-09-08 20:10:02 Microsoft Corporation
+dati/VR.EXE                                      PE32    2634801    3.10 1997-12-10 08:17:13 1998-09-26 14:52:48 Macromedia, Inc.
+dati/install/win32/it/DCOM95.EXE                 PE32    1232928    6.00 1998-03-11 01:39:29 1998-09-08 20:11:18 Microsoft Corporation
+xtras/CDPRO.X32                                  PE32      76800    2.55 1999-02-08 02:18:14 1999-09-30 19:09:53 Penworks Corporation
+dati/install/win32/it/bin/closeie.exe            PE32       3888    5.12 1999-02-11 01:06:48 1998-03-11 16:54:22 Microsoft Corporation
+dati/install/win32/ie.exe                        PE32       5984    5.12 1999-02-11 01:06:51 1998-03-11 16:54:26 Microsoft Corporation
+dati/install/win32/it/bin/runisp32.exe           PE32       4432    5.12 1999-02-11 01:06:54 1998-03-11 16:54:22 Microsoft Corporation
+dati/install/win32/it/bin/isk3ro.exe             PE32       6528    5.12 1999-03-10 03:32:25 1998-09-08 20:10:02 Microsoft Corporation
+dati/install/win32/it/bin/readme.exe             PE32       5504    5.12 1999-03-10 03:32:27 1998-09-08 20:10:02 Microsoft Corporation
+dati/install/win32/it/IE5COMP.EXE                PE32      82064    5.12 1999-03-10 20:13:08 1998-09-08 20:11:22 Microsoft Corporation
+dati/install/win32/it/ie5setup.exe               PE32     494336    5.12 1999-03-10 20:13:08 1998-09-21 11:37:42 Microsoft Corporation
+dati/install/win32/it/bin/ie3inst.exe            PE32     366656    5.12 1999-03-10 20:14:40 1998-09-08 20:10:02 Microsoft Corporation
+dati/install/win32/it/bin/iskrun.exe             PE32       6000    5.12 1999-03-10 20:14:46 1998-09-08 20:10:02 Microsoft Corporation
+dati/install/win32/it/bin/iecd.exe               PE32      14448    5.12 1999-03-12 21:02:51 1998-09-08 20:10:02 Microsoft Corporation
+883.exe                                          PE32    2638704    5.10 1999-05-23 23:32:34 1999-09-30 19:09:51 Macromedia, Inc.
+xtras/FileIo.x32                                 PE32      25088    5.10 1999-05-23 23:33:44 1999-09-30 19:09:53 Macromedia, Inc.
+
+=== files whose mtime PRECEDES their own COFF link timestamp ===
+(a file cannot be written before it is linked; where this happens
+ the mtime is synthetic, or the two clocks are in different zones)
+
+path                                           COFF (UTC)          mtime (local)       mtime - COFF
+dati/xtras/RVRPLAY.X32                         1996-10-09 03:24:50 1996-10-08 22:41:22     -17008 s = -4.72 h
+dati/install/win32/it/bin/closeie.exe          1999-02-11 01:06:48 1998-03-11 16:54:22  -29059946 s = -8072.21 h
+dati/install/win32/ie.exe                      1999-02-11 01:06:51 1998-03-11 16:54:26  -29059945 s = -8072.21 h
+dati/install/win32/it/bin/runisp32.exe         1999-02-11 01:06:54 1998-03-11 16:54:22  -29059952 s = -8072.21 h
+dati/install/win32/it/bin/isk3ro.exe           1999-03-10 03:32:25 1998-09-08 20:10:02  -15751343 s = -4375.37 h
+dati/install/win32/it/bin/readme.exe           1999-03-10 03:32:27 1998-09-08 20:10:02  -15751345 s = -4375.37 h
+dati/install/win32/it/IE5COMP.EXE              1999-03-10 20:13:08 1998-09-08 20:11:22  -15811306 s = -4392.03 h
+dati/install/win32/it/ie5setup.exe             1999-03-10 20:13:08 1998-09-21 11:37:42  -14718926 s = -4088.59 h
+dati/install/win32/it/bin/ie3inst.exe          1999-03-10 20:14:40 1998-09-08 20:10:02  -15811478 s = -4392.08 h
+dati/install/win32/it/bin/iskrun.exe           1999-03-10 20:14:46 1998-09-08 20:10:02  -15811484 s = -4392.08 h
+dati/install/win32/it/bin/iecd.exe             1999-03-12 21:02:51 1998-09-08 20:10:02  -15987169 s = -4440.88 h
+
+impossible mtimes : 11 of 19 datable binaries
+
+binaries        : 21
+by format       : NE16 2, PE32 19
+COFF range      : 1996-08-01 .. 1999-05-23
+distinct COFF days: 11  1996-08-01, 1996-10-09, 1997-07-15, 1997-09-12, 1997-12-10, 1998-03-11, 1999-02-08, 1999-02-11, 1999-03-10, 1999-03-12, 1999-05-23
+
+Authenticode: 3 of 19 PE files carry a certificate table
+    SIGNED  dati/install/win32/it/VRML2C.EXE
+    SIGNED  dati/install/win32/it/DCOM95.EXE
+    SIGNED  dati/install/win32/it/IE5COMP.EXE
+
+CompanyName / module name, by count:
+    Microsoft Corporation                    13
+    Macromedia, Inc.                         3
+    (none)                                   2
+    STUB.exe                                 1
+    IESETUP.exe                              1
+    Penworks Corporation                     1

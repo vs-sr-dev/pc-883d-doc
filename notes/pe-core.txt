@@ -1,0 +1,360 @@
+############ 883/883.exe
+file                : 883/883.exe
+size                : 2638704 bytes
+e_lfanew            : 0xC8
+machine             : 0x014C i386
+characteristics     : 0x010F  EXE
+COFF timestamp      : 927502354  1999-05-23 23:32:34 UTC
+linker version      : 5.10
+optional header     : 0x10B (PE32)
+image base          : 0x00400000
+entry point RVA     : 0x00001000  in section .text
+section alignment   : 4096 / file alignment 512
+subsystem           : 2 Windows GUI  (version 4.0)
+OS version required : 4.0
+size of image       : 184320
+checksum in header  : 0x00000000
+dll characteristics : 0x0000 (none)
+data directories    : 16
+
+Rich header         : present, XOR key 0x00104696, file offset 128..176
+  prodID   build    count    tool
+  0x0000   0        361      unknown / linker padding
+  0x0006   1668     1        Cvtres 5.00
+  0x0002   7303     1        Linker 5.10 (VC++ 5.0)
+
+VS_VERSIONINFO      : at file offset 154606
+  file version      : 7.0.2.85
+  product version   : 7.0.2.85
+  strings in block  : 182
+      VS_VERSION_INFO
+      ҽﻯ
+      StringFileInfo
+      040904b0
+      CompanyName
+      Macromedia, Inc.
+      FileDescription
+      Director Player
+      FileVersion
+      7.0.2r85
+      InternalName
+      OTTO
+      r'
+      LegalCopyright
+      Copyright © 1985-1999 Macromedia, Inc.
+      ÚY
+      LegalTrademarks
+      Director® is a registered trademark and Shockwave(tm) is a trademark of Macromedia, Inc.
+      OriginalFilename
+      Otto.exe
+      ProductName
+      Macromedia Director
+      ProductVersion
+      7.0.2
+      040904E4
+      CompanyName
+      Macromedia, Inc.
+      FileDescription
+      Director Player
+      FileVersion
+      7.0.2r85
+      InternalName
+      OTTO
+      r'
+      LegalCopyright
+      Copyright © 1985-1999 Macromedia, Inc.
+      ÚY
+      LegalTrademarks
+      Director® is a registered trademark and Shockwave(tm) is a trademark of Macromedia, Inc.
+      OriginalFilename
+      Otto.exe
+      ProductName
+
+############ 883/dati/VR.EXE
+file                : 883/dati/VR.EXE
+size                : 2634801 bytes
+e_lfanew            : 0x80
+machine             : 0x014C i386
+characteristics     : 0x010F  EXE
+COFF timestamp      : 881741833  1997-12-10 08:17:13 UTC
+linker version      : 3.10
+optional header     : 0x10B (PE32)
+image base          : 0x00400000
+entry point RVA     : 0x00112FD0  in section .text
+section alignment   : 4096 / file alignment 512
+subsystem           : 2 Windows GUI  (version 4.0)
+OS version required : 4.0
+size of image       : 1314816
+checksum in header  : 0x00000000
+dll characteristics : 0x0000 (none)
+data directories    : 16
+
+Rich header         : ABSENT
+  (absent means either a non-Microsoft linker, or a tool
+   that stripped it -- both are findings, and they differ)
+
+VS_VERSIONINFO      : at file offset 1256422
+  file version      : 6.5.0.0
+  product version   : 6.5.0.0
+  strings in block  : 156
+      VS_VERSION_INFO
+      ҽﻯ
+      StringFileInfo
+      040904b0
+      CompanyName
+      Macromedia, Inc.
+      FileDescription
+      Projector Skeleton
+      FileVersion
+      6.5r1
+      InternalName
+      PROJECTR
+      r'
+      LegalCopyright
+      Copyright © 1985-1997 Macromedia, Inc.
+      2
+      LegalTrademarks
+      Director® is a registered trademark of Macromedia
+      OriginalFilename
+      Projectr.skl
+      ProductName
+      Macromedia Director
+      ProductVersion
+      6.5
+      040904e4
+      CompanyName
+      Macromedia, Inc.
+      FileDescription
+      Projector Skeleton
+      FileVersion
+      6.5r1
+      InternalName
+      PROJECTR
+      r'
+      LegalCopyright
+      Copyright © 1985-1997 Macromedia, Inc.
+      2
+      LegalTrademarks
+      Director® is a registered trademark of Macromedia
+      OriginalFilename
+      Projectr.skl
+      ProductName
+      Macromedia Director
+      ProductVersion
+
+############ 883/dati/xtras/RVRPLAY.X32
+file                : 883/dati/xtras/RVRPLAY.X32
+size                : 1069056 bytes
+e_lfanew            : 0x80
+machine             : 0x014C i386
+characteristics     : 0x210E  DLL
+COFF timestamp      : 844831490  1996-10-09 03:24:50 UTC
+linker version      : 3.10
+optional header     : 0x10B (PE32)
+image base          : 0x10000000
+entry point RVA     : 0x000AA560  in section .text
+section alignment   : 4096 / file alignment 512
+subsystem           : 2 Windows GUI  (version 4.0)
+OS version required : 4.0
+size of image       : 1236992
+checksum in header  : 0x00000000
+dll characteristics : 0x0000 (none)
+data directories    : 16
+
+Rich header         : ABSENT
+  (absent means either a non-Microsoft linker, or a tool
+   that stripped it -- both are findings, and they differ)
+
+VS_VERSIONINFO      : ABSENT
+
+section         vaddr      vsize     rawoff    rawsize  entropy  flags
+.text      0x00001000     790232 0x00000400     790528    5.825  CODE,EXECUTE,READ
+.rdata     0x000C2000      24942 0x000C1400      25088    4.145  INITIALIZED_DATA,READ
+.data      0x000C9000     211928 0x000C7600      57856    5.316  INITIALIZED_DATA,READ,WRITE
+.idata     0x000FD000       4886 0x000D5800       5120    4.430  INITIALIZED_DATA,READ,WRITE
+.rsrc      0x000FF000     165227 0x000D6C00     165376    4.178  INITIALIZED_DATA,READ
+.reloc     0x00128000      23640 0x000FF200      24064    5.859  INITIALIZED_DATA,DISCARDABLE,READ
+sum of raw section sizes: 1068032 of 1069056 file bytes (99.90 %)
+bytes after the last section: 0
+
+imports: 5 DLLs
+  KERNEL32.dll           86 functions
+  USER32.dll             30 functions
+  GDI32.dll              16 functions
+  comdlg32.dll            1 functions
+  WSOCK32.dll            24 functions
+  total imported functions: 157
+  --- KERNEL32.dll
+        HeapAlloc
+        Beep
+        CreateDirectoryA
+        GetProcessHeap
+        HeapFree
+        GlobalUnlock
+        GlobalAlloc
+        GlobalLock
+        GetLocaleInfoA
+        RtlUnwind
+        ExitProcess
+        GlobalFree
+        GetACP
+        LCMapStringA
+        Sleep
+        GetCurrentProcessId
+        CreateFileA
+        GetFileAttributesA
+        GetLocalTime
+        WriteFile
+        FlushFileBuffers
+        SetFilePointer
+        ReadFile
+        MultiByteToWideChar
+        GetStringTypeW
+        WideCharToMultiByte
+        GetStringTypeA
+        CloseHandle
+
+############ 883/xtras/CDPRO.X32
+file                : 883/xtras/CDPRO.X32
+size                : 76800 bytes
+e_lfanew            : 0x80
+machine             : 0x014C i386
+characteristics     : 0x210E  DLL
+COFF timestamp      : 918440294  1999-02-08 02:18:14 UTC
+linker version      : 2.55
+optional header     : 0x10B (PE32)
+image base          : 0x10000000
+entry point RVA     : 0x00007B7A  in section .text
+section alignment   : 4096 / file alignment 512
+subsystem           : 2 Windows GUI  (version 4.0)
+OS version required : 1.0
+size of image       : 102400
+checksum in header  : 0x00000000
+dll characteristics : 0x0000 (none)
+data directories    : 16
+
+Rich header         : ABSENT
+  (absent means either a non-Microsoft linker, or a tool
+   that stripped it -- both are findings, and they differ)
+
+VS_VERSIONINFO      : at file offset 72822
+  file version      : 0.1.0.0
+  product version   : 0.1.0.0
+  strings in block  : 47
+      VS_VERSION_INFO
+      ҽﻯ
+      StringFileInfo
+      040904b0
+      `$
+      Comments
+      CD Pro Xtra by Penworks Corporation
+      CompanyName
+      Penworks Corporation
+      FileDescription
+      CD
+      FileVersion
+      0, 1, 0, 0
+      InternalName
+      CD
+      ¤@
+      LegalCopyright
+      Copyright © 1998 by Penworks Corporation.  All rights reserved.
+       <
+      LegalTrademarks
+      CD Pro and Penworks are trademarks of Penworks Corporation.
+      OriginalFilename
+      CDPRO.x32
+      ProductName
+       CDPro Xtra
+      ProductVersion
+      0, 1, 0, 0
+      VarFileInfo
+      Translation
+      ЉҰ
+      ㊪㍜㍺㎌㎞㎰㏂㏔㏦㏸㐊㐜㐮㑀㑒㑤㑶㒈㒚㒬㒾㓐㓢㓴㔆㔘㔪㔼㕎㕠㕲㖄㖖㖽㗆㗚㗻㘂㚢㚼㛗㝿㞛㠟㠻㪗㫊㬔㯶㲩㼲
+      〕ふボㄷ㇬㊬㒔㔄㗧㙷㜋㝵㞊㠜㠠㠤㠨㠬㠰㠴㤨㩘㫕㫚㫧㭋㭐㭝㰇㵇㸧㺴㺹㻆㾜
+      でポㅧㅬㅹ㇣㓽㨯㪸㴮㷓㹃㼋㾼䀀
+      〄ヷ㆗㈝㐟㐤㐱㓞㔌㔞㔣㕔㕮㮔㮚㮥㯐
+      ゞゥオゲ怀
+      㡙㢔㢘㢜㢠㢤㢨㢬㢰㢴㢸㢼㣀㣄㣈㣌㣐㣔㣘㣜㣠㣤㣨㣬㣰㣴㣸㣼㤀㤄㤈㤌㤐㤔㤘㤜㤠㤤㤨㤬㤰㤴㤸㤼㥀㥄㥈㥌㥐㥔㥘㥫㥹㾥瀀
+      〗〢〩〰ラㄿㅎㅓㅬㅱㅺ㆘㆟ㆦ㇁㇐㇕㇪㇯ㇻ㈑㈘㈟㊂㌌㎝㐠㔚㔟㕠㕥㕱㕷㕼㖓㖙㖡㙦㚧㜂㜋㜒㜖㜜㜠㜦㜪㜰㜴㜹㟖㠗㡲㡻㢂㢆㢌㢐㢖㢚㢠㢤㢩㣖㣜㣢㣨㣮㣴㣺㤀㤆㤌㤒㤘㨃㨔㨘㨞㨢㨨㨬㨲㨶㨻㩀㩅㩙㩣㪀㪆㪟㪥㪪㪵㫒㫗㫝㫢㬁㬌㬒㮑㮡㰌㰰㰺㲒㲪㲯㳌㳓㳝㳲㴡㴭㴳㵆㵍㵫㵲㵼㶓㷁㷖㷝㹓㹚㺊㺐㻲㻺㽇
+      〵うちㆴ㈱㈸㋮㎄㗚㗸㘒㙦㞔㞘㞜㞠㞤㞨㞬㞰㞴㞸㞼㟀㟄㟈㟌㟐㟔㟘㟜㟠㟤㟨㟬㟰㟴㯙㯟㯮㯵㰀㰇㰒㰙㰤㰫㳤㳼㴑㵎㶋㺊㺞退
+      〺㊍㊘㊝㊪㊯㌟㌲㌺㍃㍌㍟㍦㍫㍸㍽㎚㐇㐐㐙㐣㐹㐿㑱㑸㓃㓑㓘㓢㔠㔶㔾㕑㖈㖡㙗㙠㙥㙫㙶㛐㛖㝎㞖㡸㢑㥂㥕㥟㥬㥶㧛㧨㧭㧲㨦㩟㩲㩿㪍㫀㫝㫭㫿㬠㬼㭂㭠㭥㭲㮀㮖㮛㮢㮹㱣㲄㲨㳝㳪㳰㴀㴗㴤㴸㵆㵏㵚㶱㷜㷪㷳㸂㸜㸥㹈㹚㹥㹭㻪㻰㼐㼖㾿ꀀ
+      〭ジタデノヤロㄝㄥㄭㅚ㆑ㆮ㇚㇠ㇶ㈁㉢㉪㊄㊎㊙㋁㍉㍢㏍㏓㏹㏿㐘㑟㔀㖂㖔㖮㗏㘯㘻㚕㚿㛑㛗㪲㫀㭁㮚㯃㯘㯮㰭뀀
+      ㅷ㆒㕇㕌㕐㕔㕘㖭㗠㗤㗨㗬㗰㙓㚶㛷㞮㡙㡦㢋㣾㤈㤝㤮㤼㥕㦅㦏㦽㨊㨒㨜㩇㪓㪛㪥㫳㫽㭞㮲㳈㳣㳳㵏㶥㷋㷑㷝㷣㺩㺴㻓㻘㼭㼷㼽㽈㽿㾩㾯㾷㾽㿅㿋㿓㿙쀀
+      もよグザダテバブㅠㅥㆅㆋ㉰㊲㊾㋄㋖㋜㋤㋴㋼㌆㌐㌩㌳㌻㍋㍕㍟㍲㎍㎩㏨㐐㐱㓿㔌㔒㔤㔪㔲㕂㕖㕩㖀㖊㖒㖢㖽㗔㗛㗯㘙㘭㜑㜞㜤㜳㜹㝁㝐㝫㞃㞈㞨㞲㞺㟍㟭㠆㠟㡛㡺㢤㣦㤘㧆㧓㧙㧨㧮㧶㨅㨠㨹㩀㩈㩛㩼㪚㪤㫃㫊㫘㬉㬥㭘㮬㯊㯩㽭㾆㿵
+      のエチヲㅭㆅㇿ㈘㌍㌦㍖㍯㔕㔙㔝㔡㔥㔩㔭㔱㔵㔹㔽㕁㟠㠖㡆㡧㬱㬷㭵㭽㮇㮏㮕㯐㯘㯞㯦㰑㱰㲐㳖㳪㳳㴍㴢㴨㴮㶆㶌㶔㶢㷞㷭㸂㹢㹨㹹㹿㺅㺡㻇㻟㻩㼺㽌㽟㾔㾞㾤㾲
+      ㋓㋞㑻㒍㒔㓘㓢㓰㓶㔄㔸㔿㕐㕢㕫㕽㖕㖶㖾㗕㗧㜶㟤㟨㟷㠐㠣㡮㤀㤊㤳㦢㦨㦮㦴㦺㧀㧆㧌㧒㧘㧞㧤㧪㧰㧶㧼㨂㨈㨎㨔㨚㨠㨦㨬㨲㨸㨾㩄㩊㩐㩖㩜㩢㩨㩮㩴㩺㪎
+
+############ 883/xtras/FileIo.x32
+file                : 883/xtras/FileIo.x32
+size                : 25088 bytes
+e_lfanew            : 0xC0
+machine             : 0x014C i386
+characteristics     : 0x210E  DLL
+COFF timestamp      : 927502424  1999-05-23 23:33:44 UTC
+linker version      : 5.10
+optional header     : 0x10B (PE32)
+image base          : 0x6E160000
+entry point RVA     : 0x00004150  in section .text
+section alignment   : 4096 / file alignment 512
+subsystem           : 2 Windows GUI  (version 4.0)
+OS version required : 4.0
+size of image       : 40960
+checksum in header  : 0x00000000
+dll characteristics : 0x0000 (none)
+data directories    : 16
+
+Rich header         : present, XOR key 0x21CC0E0F, file offset 128..176
+  prodID   build    count    tool
+  0x0000   0        50       unknown / linker padding
+  0x0006   1668     1        Cvtres 5.00
+  0x0002   7303     22       Linker 5.10 (VC++ 5.0)
+
+VS_VERSIONINFO      : at file offset 22118
+  file version      : 7.0.2.85
+  product version   : 7.0.2.85
+  strings in block  : 49
+      VS_VERSION_INFO
+      ҽﻯ
+      StringFileInfo
+      040904b0
+      CompanyName
+      Macromedia, Inc.
+      FileDescription
+      Director Support
+      FileVersion
+      7.0.2r85
+      InternalName
+      r'
+      LegalCopyright
+      Copyright © 1985-1999 Macromedia, Inc.
+      ÚY
+      LegalTrademarks
+      Director® is a registered trademark and Shockwave(tm) is a trademark of Macromedia, Inc.
+      OriginalFilename
+      ProductName
+      Macromedia Director
+      ProductVersion
+      7.0.2
+      040904E4
+      CompanyName
+      Macromedia, Inc.
+      FileDescription
+      Director Support
+      FileVersion
+      7.0.2r85
+      InternalName
+      r'
+      LegalCopyright
+      Copyright © 1985-1999 Macromedia, Inc.
+      ÚY
+      LegalTrademarks
+      Director® is a registered trademark and Shockwave(tm) is a trademark of Macromedia, Inc.
+      OriginalFilename
+      ProductName
+      Macromedia Director
+      ProductVersion
+      7.0.2
+      VarFileInfo
+

@@ -1,0 +1,139 @@
+files scanned            142
+printable runs >= 5      1569177
+case sensitive           False
+
+token                hits   where
+------------------------------------------------------------------------
+aworld                  3
+      883d.exe +0x3586D
+         AWORLD.EXE
+      883d.exe +0x3592D
+         Aworld.ini
+      883d.exe +0x3654A
+         %TargetDir%\aworld.exe
+activeworld             2
+      menuDir7.dxr +0xB3B640
+          ActiveWorlds 883?
+      menuDir7.dxr +0xB3B75A
+          necessario un client diverso, chiamato ActiveWorlds 883. Cliccando sul pulsante "INSTALLAZIONE" il 
+active world            1
+      menuDir7.dxr +0xB22AB0
+          possibile entrare nel mondo tridimensionale degli 883 semplicemente installando ed eseguendo  il pr
+tribumatta              0
+883D                   40
+      LEGGIMI.TXT +0x401
+         - 883D per la navigazione e il collegamento al mondo virtuale degli 883 in Internet;
+      menuDir7.dxr +0x15A7B
+         Interfaccia_ON_883D
+      menuDir7.dxr +0x18E3F
+         883D_avanti_indietro
+      menuDir7.dxr +0x18EA7
+         883D_avanti_indietro
+      menuDir7.dxr +0x18F0F
+         883D_pulsanti_on
+      menuDir7.dxr +0x18F73
+         883D_pulsanti_on
+      menuDir7.dxr +0x193C9
+         883D_back_01
+      menuDir7.dxr +0x19429
+         883D_back_02
+awlogin                 0
+universe                0
+vrt                    40  (+2 inside compressed/encoded files, not strings)
+      883.exe +0x1359F7
+         =SSIDtg=NIDEtX=HSUPtI=NILRt-=LEVRt
+      SLOT.DXR +0x4CC31D
+         zm`VRTW]bdhmv
+      SLOT.DXR +0x4CC6AF
+         }|ytog^VRTYcs~
+      SLOT.DXR +0x4CF42F
+         scVRT^lx
+      SLOT.DXR +0x4D9051
+         jVRTU]bouvzy
+      menuDir7.dxr +0x243F0
+         QTVRGetQTVRType
+      menuDir7.dxr +0xBF88AA
+         }|vrtu
+      menuDir7.dxr +0xC1C798
+         VRttvv
+browser.exe             0
+energybank              5
+      menuDir7.dxr +0x16F79
+         coll_energybank
+      menuDir7.dxr +0x17223
+         Interfaccia_energybank_01
+      menuDir7.dxr +0x1728F
+         Interfaccia_energybank_02
+      menuDir7.dxr +0x172FB
+         Interfaccia_energybank_03
+      menuDir7.dxr +0x1C41E
+         http://www.energybank.it
+moltimedia             40
+      883.exe +0x27B8A9
+         Alessandro ciao - Moltimedia
+      SLOT.DXR +0x2DFEA
+         Alessandro ciao - Moltimedia
+      menuDir7.dxr +0x24FB3
+         Alessandro ciao - Moltimedia
+      883d.exe +0x31AD0
+         vrml.moltimedia.it-aw
+      883d.exe +0x31B70
+         cache\art\vrml.moltimedia.it-aw
+      883d.exe +0x31C0A
+         'cache\art\vrml.moltimedia.it-aw\avatars
+      883d.exe +0x31CF2
+         'cache\art\vrml.moltimedia.it-aw\avatars
+      883d.exe +0x31DDC
+         cache\art\vrml.moltimedia.it-aw
+belloni                 2
+      SLOT.DXR +0x2DFD5
+         Emanuele Belloni - 
+      VR.EXE +0x1AB8AE
+         Emanuele Belloni - 
+tiscali                40  (+8 inside compressed/encoded files, not strings)
+      LEGGIMI.TXT +0x457
+         - MICROSOFT EXPLORER e l'ABBONAMENTO con TISCALI per collegarsi da subito GRATIS ad INTERNET.
+      menuDir7.dxr +0x18401
+         Tiscali
+      menuDir7.dxr +0x19B9D
+         Interfaccia_tiscali
+      menuDir7.dxr +0x19C03
+         Interfaccia_tiscali_install
+      menuDir7.dxr +0x19D51
+         tiscali_back_01
+      menuDir7.dxr +0x19DB3
+         tiscali_back_02
+      menuDir7.dxr +0x19E15
+         tiscali_back_03
+      menuDir7.dxr +0x19E77
+         tiscali_back_04
+www.883                 6
+      LEGGIMI.TXT +0x7E6
+          essere trovato sul sito www.883.com
+      menuDir7.dxr +0x1C43C
+         http://www.883.com
+      menuDir7.dxr +0x23414
+         http://www.883d.com
+      menuDir7.dxr +0xB22C65
+         indirizzo www.883d.com
+      INSTALL.INS +0x1DB8
+         URL14=http://www.883.com
+      INSTALL.INS +0x21F3
+         883.url=http://www.883.com
+avatar                 10
+      menuDir7.dxr +0xB469C6
+         Una volta collegati vedrete il MONDO 883D attraverso gli occhi del vostro Avatar.
+      menuDir7.dxr +0xB46A18
+         AVATAR 
+      menuDir7.dxr +0xB46B79
+         Potete percorrere strade, vedere case, locali e quant'altro, incontrando sul vostro cammino altri ut
+      menuDir7.dxr +0xB4F934
+          sopra la testa del vostro avatar.
+      menuDir7.dxr +0xB4FA0E
+          possibile memorizzare i propri posti preferiti del MONDO 883 inserendoli nella lista sempre present
+      883d.exe +0x31B65
+         avatars
+      883d.exe +0x31C0A
+         'cache\art\vrml.moltimedia.it-aw\avatars
+      883d.exe +0x31CE4
+         avatars.dat

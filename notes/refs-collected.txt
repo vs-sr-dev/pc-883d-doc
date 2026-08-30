@@ -1,0 +1,42 @@
+# Filename-shaped strings harvested from the Director literal
+# pools and name tables of SLOT.DXR, VRMAC.DXR, menuDir7.dxr,
+# 883.exe and VR.EXE, plus the disc's plain-text config files.
+# Collected by tools/collectrefs.py; resolved by tools/resolve.py.
+
+.swf
+883mach.mov
+closeie.EXE
+dati\install\qtime30.exe
+dati\MenuDir7.dir
+H883D1.Mov
+H883D2.mov
+H883D3.mov
+Hexit.mov
+Hfoto.mov
+HIntro.mov
+Hpuls.mov
+I01web.mov
+I02tras.mov
+I03bar.mov
+I04canz.mov
+I05timid.mov
+I06mill.mov
+ICWCONN1.EXE
+ie.exe
+install:ie45.sea
+install\883d.exe
+install\cdsetup.exe
+Monaco01.jpg
+Monaco05.jpg
+Monaco06.jpg
+monaco07.jpg
+monaco08.jpg
+monazz.mov
+monGia.mov
+monVer.mov
+null.swf
+pref883CD.txt
+runisp32.exe
+video1.mov
+video2.mov
+vr.exe

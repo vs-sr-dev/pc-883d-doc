@@ -1,0 +1,51 @@
+embedded Director containers found: 1
+    [0] offset 2585248      magic XFIR codec 39VM
+
+file            : 883/883.exe
+container at    : offset 2585248
+magic           : XFIR  (little-endian lengths, tags byte-reversed)
+declared length : 53444  (file has 53456 bytes from that offset)
+codec tag       : MV93
+imap entries    : 1   file version field: 1406
+mmap at         : offset 2585292
+mmap props/entry: 24 / 20 bytes
+mmap used/max   : 164 / 202
+
+=== Lnam chunk 130: 35 names ===
+    0  exitFrame
+    1  percor
+    2  play
+    3  entra
+    4  platform
+    5  pathName
+    6  return
+    7  percorso
+    8  script
+    9  alertHook
+   10  QuickTimeVersion
+   11  go
+   12  frame
+   13  me
+   14  msg
+   15  err
+   16  mouseUp
+   17  machineType
+   18  open
+   19  quit
+   20  put
+   21  quickTimePresent
+   22  __
+   23  namePPC
+   24  nameW32
+   25  net
+   26  xtra
+   27  type
+   28  default
+   29  netlib
+   30  package
+   31  info
+   32  qt
+   33  colourdepth
+   34  mouseDown
+
+names read: 35 of 35 declared

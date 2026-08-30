@@ -1,0 +1,49 @@
+file            : 883/dati/VRMAC.DXR
+container at    : offset 0
+magic           : XFIR  (little-endian lengths, tags byte-reversed)
+declared length : 930316  (file has 930324 bytes from that offset)
+codec tag       : MV93
+imap entries    : 1   file version field: 1406
+mmap at         : offset 44
+mmap props/entry: 24 / 20 bytes
+mmap used/max   : 712 / 1021
+
+=== chunk census by tag ===
+tag        count          bytes    share
+-------- ------- -------------- --------
+BITD          42         854928   92.04%
+mmap           1          20444    2.20%
+VWSC           1          18840    2.03%
+CASt          77           8455    0.91%
+Lscr          25           7760    0.84%
+FXmp           1           6655    0.72%
+sndS           1           4608    0.50%
+XTRl           1           1278    0.14%
+KEY*           1           1212    0.13%
+XMED           1           1036    0.11%
+Lnam           1            895    0.10%
+Fmap           1            586    0.06%
+CAS*           1            508    0.05%
+Lctx           1            408    0.04%
+Sord           1            328    0.04%
+STXT           5            207    0.02%
+VWFI           1            135    0.01%
+sndH           1            100    0.01%
+DRCF           1             84    0.01%
+MCsL           1             58    0.01%
+FCOL           1             56    0.01%
+Cinf           1             54    0.01%
+VWLB           1             51    0.01%
+SCRF           2             48    0.01%
+cupt           1             40    0.00%
+VERS           1             28    0.00%
+imap           1             24    0.00%
+free         534              0    0.00%
+junk           3              0    0.00%
+snd            1              0    0.00%
+-------- ------- -------------- --------
+TOTAL        711         928826  100.00%
+
+entry 0 (the outer container) declares 930316 bytes and is excluded above.
+free/junk entries : 537 of 711 (75.5% of the map is dead space)
+chunk bytes + headers: 930210 of 930324 file bytes (99.99%)

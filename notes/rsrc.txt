@@ -1,0 +1,46 @@
+file        : 883/883.exe
+size        : 2638704
+  .rsrc     : vaddr 0x0001F000 vsize 54048 rawoff 0x1A800 rawsize 54272
+  BITMAP         leaves=5    bytes=39990
+  ICON           leaves=4    bytes=4640
+  DIALOG         leaves=3    bytes=3148
+  STRING         leaves=7    bytes=3054
+  GROUP_ICON     leaves=1    bytes=62
+  VERSION        leaves=1    bytes=1748
+  total in leaves : 52642
+
+file        : 883/dati/VR.EXE
+size        : 2634801
+  .rsrc     : vaddr 0x0013D000 vsize 16384 rawoff 0x12F600 rawsize 15872
+  named          leaves=4    bytes=1532
+  CURSOR         leaves=3    bytes=928
+  BITMAP         leaves=12   bytes=1848
+  ICON           leaves=2    bytes=1040
+  DIALOG         leaves=1    bytes=240
+  STRING         leaves=13   bytes=2998
+  RCDATA         leaves=1    bytes=2270
+  GROUP_CURSOR   leaves=3    bytes=60
+  GROUP_ICON     leaves=1    bytes=34
+  VERSION        leaves=1    bytes=1616
+  type 255       leaves=1    bytes=4
+  total in leaves : 12570
+
+file        : 883/xtras/CDPRO.X32
+size        : 76800
+  .rsrc     : vaddr 0x00017000 vsize 1355 rawoff 0x11C00 rawsize 1536
+  VERSION        leaves=1    bytes=1036
+  total in leaves : 1036
+
+file        : 883/xtras/FileIo.x32
+size        : 25088
+  .rsrc     : vaddr 0x00008000 vsize 1792 rawoff 0x5600 rawsize 2048
+  VERSION        leaves=1    bytes=1692
+  total in leaves : 1692
+
+file        : 883/dati/xtras/RVRPLAY.X32
+size        : 1069056
+  .rsrc     : vaddr 0x000FF000 vsize 165227 rawoff 0xD6C00 rawsize 165376
+  BITMAP         leaves=1    bytes=136066
+  DIALOG         leaves=4    bytes=884
+  total in leaves : 136950
+

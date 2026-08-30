@@ -1,0 +1,128 @@
+path                                         clock     mtime (local)       internal              mtime-int        +1yr
+-------------------------------------------- --------- ------------------- ------------------- ----------- -----------
+883.exe                                      PE/COFF   1999-09-30 19:09:51 1999-05-23 23:32:34 +3115:37:17 +11899:37:17
+dati/VR.EXE                                  PE/COFF   1998-09-26 14:52:48 1997-12-10 08:17:13 +6966:35:35 +15726:35:35
+dati/install/qtime30.exe                     PE/COFF   1998-01-14 14:33:38 1996-08-01 20:38:18 +12737:55:20 +21497:55:20
+dati/install/win32/ie.exe                    PE/COFF   1998-03-11 16:54:26 1999-02-11 01:06:51 -8072:12:25  +687:47:35
+dati/install/win32/it/ADVAUTH.CAB            CAB inner 1998-09-08 20:20:38 1999-03-23 16:33:02 -4700:12:24 +4059:47:36
+dati/install/win32/it/AOLSUPP.CAB            CAB inner 1998-09-08 20:41:16 1999-03-23 16:33:02 -4699:51:46 +4060:08:14
+dati/install/win32/it/AXA.CAB                CAB inner 1998-09-08 20:40:34 1999-02-16 12:49:20 -3856:08:46 +4903:51:14
+dati/install/win32/it/AXA2.CAB               CAB inner 1998-09-08 20:28:14 1998-06-17 13:08:16 +1999:19:58 +10759:19:58
+dati/install/win32/it/AXA3.CAB               CAB inner 1998-09-08 20:40:40 1999-02-16 12:49:18 -3856:08:38 +4903:51:22
+dati/install/win32/it/BRANDING.CAB           CAB inner 1998-09-21 11:37:38 1999-09-21 09:37:36 -8757:59:58    +2:00:02   <-- YEAR SKEW
+dati/install/win32/it/DCOM95.EXE             PE/COFF   1998-09-08 20:11:18 1998-03-11 01:39:29 +4362:31:49 +13122:31:49
+dati/install/win32/it/DXDDEX.CAB             CAB inner 1998-09-08 20:36:50 1999-01-11 13:50:58 -2993:14:08 +5766:45:52
+dati/install/win32/it/DXMINI.CAB             CAB inner 1998-09-08 20:36:48 1997-07-01 13:27:32 +10423:09:16 +19183:09:16
+dati/install/win32/it/FONTCORE.CAB           CAB inner 1998-09-08 20:29:30 1998-11-10 15:16:22 -1506:46:52 +7253:13:08
+dati/install/win32/it/FONTSUP.CAB            CAB inner 1998-09-08 20:48:04 1998-11-10 16:40:26 -1507:52:22 +7252:07:38
+dati/install/win32/it/GSETUP95.CAB           CAB inner 1998-09-08 20:10:30 1999-03-23 16:33:02 -4700:22:32 +4059:37:28
+dati/install/win32/it/GSETUPNT.CAB           CAB inner 1998-09-08 20:10:18 1999-03-23 16:28:08 -4700:17:50 +4059:42:10
+dati/install/win32/it/HELPCONT.CAB           CAB inner 1998-09-08 20:21:28 1999-03-23 16:33:02 -4700:11:34 +4059:48:26
+dati/install/win32/it/HHUPD.CAB              CAB inner 1998-09-08 20:21:16 1999-02-16 20:33:52 -3864:12:36 +4895:47:24
+dati/install/win32/it/ICW.CAB                CAB inner 1998-09-08 20:28:56 1999-03-30 16:41:14 -4868:12:18 +3891:47:42
+dati/install/win32/it/IE4MFC40.CAB           CAB inner 1998-09-08 20:28:36 1998-11-17 16:02:54 -1675:34:18 +7084:25:42
+dati/install/win32/it/IE5COMP.EXE            PE/COFF   1998-09-08 20:11:22 1999-03-10 20:13:08 -4392:01:46 +4367:58:14
+dati/install/win32/it/IECIF.CAB              CAB inner 1998-09-21 11:37:42 1999-09-21 09:37:36 -8757:59:54    +2:00:06   <-- YEAR SKEW
+dati/install/win32/it/IEDATA.CAB             CAB inner 1998-09-08 20:29:34 1999-03-23 16:33:02 -4700:03:28 +4059:56:32
+dati/install/win32/it/IEDATAJA.CAB           CAB inner 1998-09-08 20:28:12 1999-03-23 16:33:02 -4700:04:50 +4059:55:10
+dati/install/win32/it/IEJAVA.CAB             CAB inner 1998-09-08 20:28:12 1999-03-10 11:49:14 -4383:21:02 +4376:38:58
+dati/install/win32/it/IELPKAD.CAB            CAB inner 1998-09-08 20:49:00 1998-12-22 13:55:48 -2513:06:48 +6246:53:12
+dati/install/win32/it/IENT_S1.CAB            CAB inner 1998-09-08 20:12:38 1999-03-29 09:57:48 -4837:45:10 +3922:14:50
+dati/install/win32/it/IENT_S2.CAB            CAB inner 1998-09-08 20:13:40 1999-03-29 09:58:14 -4837:44:34 +3922:15:26
+dati/install/win32/it/IENT_S3.CAB            CAB inner 1998-09-08 20:14:38 1999-03-29 09:58:50 -4837:44:12 +3922:15:48
+dati/install/win32/it/IENT_S4.CAB            CAB inner 1998-09-08 20:15:30 1999-03-29 09:59:16 -4837:43:46 +3922:16:14
+dati/install/win32/it/IENT_S5.CAB            CAB inner 1998-09-08 20:15:32 1999-03-29 09:59:16 -4837:43:44 +3922:16:16
+dati/install/win32/it/IE_EXTRA.CAB           CAB inner 1998-09-08 20:31:18 1999-03-23 16:33:02 -4700:01:44 +4059:58:16
+dati/install/win32/it/IE_S1.CAB              CAB inner 1998-09-08 20:17:10 1999-03-29 10:01:32 -4837:44:22 +3922:15:38
+dati/install/win32/it/IE_S2.CAB              CAB inner 1998-09-08 20:18:06 1999-03-29 10:01:58 -4837:43:52 +3922:16:08
+dati/install/win32/it/IE_S3.CAB              CAB inner 1998-09-08 20:18:56 1999-03-29 10:02:30 -4837:43:34 +3922:16:26
+dati/install/win32/it/IE_S4.CAB              CAB inner 1998-09-08 20:19:50 1999-03-29 10:02:52 -4837:43:02 +3922:16:58
+dati/install/win32/it/MAILNEWS.CAB           CAB inner 1998-09-08 20:35:20 1999-03-24 02:07:00 -4709:31:40 +4050:28:20
+dati/install/win32/it/MDAC_IE5.CAB           CAB inner 1998-09-08 20:31:06 1999-03-15 18:44:02 -4510:12:56 +4249:47:04
+dati/install/win32/it/MOBILE95.CAB           CAB inner 1998-09-08 20:20:20 1999-03-29 15:57:14 -4843:36:54 +3916:23:06
+dati/install/win32/it/MOBILENT.CAB           CAB inner 1998-09-08 20:20:34 1999-03-29 15:57:14 -4843:36:40 +3916:23:20
+dati/install/win32/it/MPCDCS.CAB             CAB inner 1998-09-08 20:37:54 1998-11-24 19:03:10 -1846:25:16 +6913:34:44
+dati/install/win32/it/MPLAYER2.CAB           CAB inner 1998-09-08 20:37:38 1999-03-23 12:02:04 -4695:24:26 +4064:35:34
+dati/install/win32/it/MSN_AUTH.CAB           CAB inner 1998-09-08 20:20:40 1999-03-23 16:33:02 -4700:12:22 +4059:47:38
+dati/install/win32/it/SETUPNT.CAB            CAB inner 1998-09-08 20:11:50 1999-03-29 10:34:16 -4838:22:26 +3921:37:34
+dati/install/win32/it/SETUPW95.CAB           CAB inner 1998-09-08 20:16:14 1999-03-29 10:40:08 -4838:23:54 +3921:36:06
+dati/install/win32/it/SWDIR.CAB              CAB inner 1998-09-08 20:42:12 1999-02-03 18:58:44 -3550:16:32 +5209:43:28
+dati/install/win32/it/SWFLASH.CAB            CAB inner 1998-09-08 20:45:00 1998-12-09 17:31:06 -2204:46:06 +6555:13:54
+dati/install/win32/it/TS95.CAB               CAB inner 1998-09-08 20:19:54 1999-03-04 13:15:10 -4240:55:16 +4519:04:44
+dati/install/win32/it/TSNT.CAB               CAB inner 1998-09-08 20:20:00 1999-03-04 13:15:28 -4240:55:28 +4519:04:32
+dati/install/win32/it/VBSCRIPT.CAB           CAB inner 1998-09-08 20:47:38 1999-03-23 16:33:02 -4699:45:24 +4060:14:36
+dati/install/win32/it/VGX.CAB                CAB inner 1998-09-08 20:41:08 1999-02-08 23:23:22 -3674:42:14 +5085:17:46
+dati/install/win32/it/VMX86_01.CAB           CAB inner 1998-09-08 20:26:16 1999-03-10 09:37:04 -4381:10:48 +4378:49:12
+dati/install/win32/it/VMX86_02.CAB           CAB inner 1998-09-08 20:28:08 1999-03-15 19:11:46 -4510:43:38 +4249:16:22
+dati/install/win32/it/VRML2C.EXE             PE/COFF   1998-09-08 20:40:02 1997-07-15 11:48:12 +10088:51:50 +18848:51:50
+dati/install/win32/it/WAB.CAB                CAB inner 1998-09-08 20:34:24 1999-03-24 02:07:00 -4709:32:36 +4050:27:24
+dati/install/win32/it/WEBFLDRS.CAB           CAB inner 1998-09-08 20:47:24 1999-03-23 16:33:02 -4699:45:38 +4060:14:22
+dati/install/win32/it/WPIE5X86.CAB           CAB inner 1998-09-08 20:46:30 1999-01-28 10:51:30 -3398:05:00 +5361:55:00
+dati/install/win32/it/ie5setup.exe           PE/COFF   1998-09-21 11:37:42 1999-03-10 20:13:08 -4088:35:26 +4671:24:34
+dati/install/win32/it/bin/closeie.exe        PE/COFF   1998-03-11 16:54:22 1999-02-11 01:06:48 -8072:12:26  +687:47:34
+dati/install/win32/it/bin/ie3inst.exe        PE/COFF   1998-09-08 20:10:02 1999-03-10 20:14:40 -4392:04:38 +4367:55:22
+dati/install/win32/it/bin/iecd.exe           PE/COFF   1998-09-08 20:10:02 1999-03-12 21:02:51 -4440:52:49 +4319:07:11
+dati/install/win32/it/bin/isk3ro.exe         PE/COFF   1998-09-08 20:10:02 1999-03-10 03:32:25 -4375:22:23 +4384:37:37
+dati/install/win32/it/bin/iskrun.exe         PE/COFF   1998-09-08 20:10:02 1999-03-10 20:14:46 -4392:04:44 +4367:55:16
+dati/install/win32/it/bin/readme.exe         PE/COFF   1998-09-08 20:10:02 1999-03-10 03:32:27 -4375:22:25 +4384:37:35
+dati/install/win32/it/bin/runisp32.exe       PE/COFF   1998-03-11 16:54:22 1999-02-11 01:06:54 -8072:12:32  +687:47:28
+dati/install/win32/it/bin/welc.exe           PE/COFF   1998-09-08 20:10:02 1997-09-12 12:03:12 +8672:06:50 +17432:06:50
+dati/video/883mach.Mov                       QT mvhd   1998-09-23 22:10:08 1998-09-23 20:16:50    +1:53:18 +8761:53:18
+dati/video/H883D1.Mov                        QT mvhd   1998-09-26 14:29:46 1998-09-26 12:36:45    +1:53:01 +8761:53:01
+dati/video/H883D2.Mov                        QT mvhd   1998-09-25 13:34:04 1998-09-25 11:40:56    +1:53:08 +8761:53:08
+dati/video/H883D3.Mov                        QT mvhd   1998-09-26 15:11:33 1998-09-26 13:11:29    +2:00:04 +8762:00:04
+dati/video/HIntro.Mov                        QT mvhd   1998-09-24 22:32:30 1998-09-24 20:35:10    +1:57:20 +8761:57:20
+dati/video/Hexit.Mov                         QT mvhd   1998-09-26 13:58:02 1998-09-26 12:05:01    +1:53:01 +8761:53:01
+dati/video/Hfoto.Mov                         QT mvhd   1998-09-24 00:38:44 1998-09-23 22:45:27    +1:53:17 +8761:53:17
+dati/video/Hpuls.Mov                         QT mvhd   1998-09-24 00:27:02 1998-09-23 22:33:43    +1:53:19 +8761:53:19
+dati/video/I01web.mov                        QT mvhd   1999-09-30 19:33:11 1998-09-30 11:18:21 +8768:14:50 +17552:14:50
+dati/video/I02tras.mov                       QT mvhd   1998-09-20 15:16:58 1999-09-20 13:03:56 -8757:46:58    +2:13:02   <-- YEAR SKEW
+dati/video/I03bar.mov                        QT mvhd   1998-09-20 16:15:00 1999-09-20 14:02:15 -8757:47:15    +2:12:45   <-- YEAR SKEW
+dati/video/I04canz.mov                       QT mvhd   1998-09-20 21:19:20 1998-09-20 19:19:03    +2:00:17 +8762:00:17
+dati/video/I05timid.mov                      QT mvhd   1998-09-20 19:37:08 1999-09-20 17:37:05 -8757:59:57    +2:00:03   <-- YEAR SKEW
+dati/video/I06mill.mov                       QT mvhd   1998-09-20 15:47:42 1999-09-20 13:34:27 -8757:46:45    +2:13:15   <-- YEAR SKEW
+dati/video/VIDEO_01.mov                      QT mvhd   1998-09-26 12:44:38 1998-09-26 10:51:14    +1:53:24 +8761:53:24
+dati/video/VIDEO_02.mov                      QT mvhd   1998-09-24 05:14:14 1999-09-24 03:07:50 -8757:53:36    +2:06:24   <-- YEAR SKEW
+dati/video/monAzz.mov                        QT mvhd   1998-09-18 19:07:20 1998-09-18 17:07:16    +2:00:04 +8762:00:04
+dati/video/monGia.mov                        QT mvhd   1998-09-18 19:07:46 1998-09-18 17:07:43    +2:00:03 +8762:00:03
+dati/video/monVer.mov                        QT mvhd   1998-09-18 19:08:18 1998-09-18 17:08:07    +2:00:11 +8762:00:11
+dati/xtras/RVRPLAY.X32                       PE/COFF   1996-10-08 22:41:22 1996-10-09 03:24:50    -4:43:28 +8755:16:32
+xtras/CDPRO.X32                              PE/COFF   1999-09-30 19:09:53 1999-02-08 02:18:14 +5632:51:39 +14416:51:39
+xtras/FileIo.x32                             PE/COFF   1999-09-30 19:09:53 1999-05-23 23:33:44 +3115:36:09 +11899:36:09
+
+files with two clocks : 89
+negative residues     : 65  (mtime before the file could exist)
+
+=== files whose mtime is exactly one year early ===
+(month, day and time of day agree with the internal clock once the
+ +7200 s UTC offset is applied; only the year differs, by one)
+
+path                                         clock     mtime (local)       internal (UTC)      residue after +1yr
+dati/install/win32/it/BRANDING.CAB           CAB inner 1998-09-21 11:37:38 1999-09-21 09:37:36 +2:00:02
+dati/install/win32/it/IECIF.CAB              CAB inner 1998-09-21 11:37:42 1999-09-21 09:37:36 +2:00:06
+dati/video/I02tras.mov                       QT mvhd   1998-09-20 15:16:58 1999-09-20 13:03:56 +2:13:02
+dati/video/I03bar.mov                        QT mvhd   1998-09-20 16:15:00 1999-09-20 14:02:15 +2:12:45
+dati/video/I05timid.mov                      QT mvhd   1998-09-20 19:37:08 1999-09-20 17:37:05 +2:00:03
+dati/video/I06mill.mov                       QT mvhd   1998-09-20 15:47:42 1999-09-20 13:34:27 +2:13:15
+dati/video/VIDEO_02.mov                      QT mvhd   1998-09-24 05:14:14 1999-09-24 03:07:50 +2:06:24
+
+year-skewed files     : 7 of 89
+
+=== control: files where the two clocks agree to within 30 min ===
+(residue within 30 minutes of +7200 s, i.e. CEST plus write time)
+
+dati/video/883mach.Mov                       QT mvhd   1998-09-23 22:10:08 1998-09-23 20:16:50 +1:53:18
+dati/video/H883D1.Mov                        QT mvhd   1998-09-26 14:29:46 1998-09-26 12:36:45 +1:53:01
+dati/video/H883D2.Mov                        QT mvhd   1998-09-25 13:34:04 1998-09-25 11:40:56 +1:53:08
+dati/video/H883D3.Mov                        QT mvhd   1998-09-26 15:11:33 1998-09-26 13:11:29 +2:00:04
+dati/video/HIntro.Mov                        QT mvhd   1998-09-24 22:32:30 1998-09-24 20:35:10 +1:57:20
+dati/video/Hexit.Mov                         QT mvhd   1998-09-26 13:58:02 1998-09-26 12:05:01 +1:53:01
+dati/video/Hfoto.Mov                         QT mvhd   1998-09-24 00:38:44 1998-09-23 22:45:27 +1:53:17
+dati/video/Hpuls.Mov                         QT mvhd   1998-09-24 00:27:02 1998-09-23 22:33:43 +1:53:19
+dati/video/I04canz.mov                       QT mvhd   1998-09-20 21:19:20 1998-09-20 19:19:03 +2:00:17
+dati/video/VIDEO_01.mov                      QT mvhd   1998-09-26 12:44:38 1998-09-26 10:51:14 +1:53:24
+dati/video/monAzz.mov                        QT mvhd   1998-09-18 19:07:20 1998-09-18 17:07:16 +2:00:04
+dati/video/monGia.mov                        QT mvhd   1998-09-18 19:07:46 1998-09-18 17:07:43 +2:00:03
+dati/video/monVer.mov                        QT mvhd   1998-09-18 19:08:18 1998-09-18 17:08:07 +2:00:11
+
+agreeing files        : 13 of 89

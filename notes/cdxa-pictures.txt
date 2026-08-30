@@ -1,0 +1,50 @@
+file            : 883/PICTURES/JACKET01.00A
+size            : 16508 bytes
+header          : RIFF size 16500, fmt 16 bytes, data 16464 bytes
+payload bytes   : 16464
+sectors of 2352 : 7, remainder 0 
+sync patterns   : 7 of 7 correct
+mode bytes      : 0x02
+subheader dup   : 7 of 7 match (the spec requires the copy)
+distinct subheaders:
+    file=1   channel=1   submode=0x62 RT|FORM2|VIDEO               coding=0x2F   x5
+    file=1   channel=1   submode=0x62 RT|FORM2|VIDEO               coding=0x0F   x1
+    file=1   channel=1   submode=0xE3 EOF|RT|FORM2|VIDEO|EOR       coding=0x2F   x1
+first sector MSF: 45:30:02  ->  LBA 204602
+last  sector MSF: 45:30:08  ->  LBA 204608
+addresses       : contiguous, ascending
+payload head    : 00 00 01 ba 21 00 01 00 01 80 1b 91 00 00 01 bb  b'\x00\x00\x01\xba!\x00\x01\x00\x01\x80\x1b\x91\x00\x00\x01\xbb'
+
+file            : 883/PICTURES/JACKET01.00L
+size            : 32972 bytes
+header          : RIFF size 32964, fmt 16 bytes, data 32928 bytes
+payload bytes   : 32928
+sectors of 2352 : 14, remainder 0 
+sync patterns   : 14 of 14 correct
+mode bytes      : 0x02
+subheader dup   : 14 of 14 match (the spec requires the copy)
+distinct subheaders:
+    file=1   channel=1   submode=0x62 RT|FORM2|VIDEO               coding=0x3F   x12
+    file=1   channel=1   submode=0x62 RT|FORM2|VIDEO               coding=0x0F   x1
+    file=1   channel=1   submode=0xE3 EOF|RT|FORM2|VIDEO|EOR       coding=0x3F   x1
+first sector MSF: 45:30:09  ->  LBA 204609
+last  sector MSF: 45:30:22  ->  LBA 204622
+addresses       : contiguous, ascending
+payload head    : 00 00 01 ba 21 00 01 00 01 80 1b 91 00 00 01 bb  b'\x00\x00\x01\xba!\x00\x01\x00\x01\x80\x1b\x91\x00\x00\x01\xbb'
+
+file            : 883/PICTURES/JACKET01.00P
+size            : 7100 bytes
+header          : RIFF size 7092, fmt 16 bytes, data 7056 bytes
+payload bytes   : 7056
+sectors of 2352 : 3, remainder 0 
+sync patterns   : 3 of 3 correct
+mode bytes      : 0x02
+subheader dup   : 3 of 3 match (the spec requires the copy)
+distinct subheaders:
+    file=1   channel=1   submode=0x62 RT|FORM2|VIDEO               coding=0x0F   x1
+    file=1   channel=1   submode=0x62 RT|FORM2|VIDEO               coding=0x1F   x1
+    file=1   channel=1   submode=0xE3 EOF|RT|FORM2|VIDEO|EOR       coding=0x1F   x1
+first sector MSF: 45:30:23  ->  LBA 204623
+last  sector MSF: 45:30:25  ->  LBA 204625
+addresses       : contiguous, ascending
+payload head    : 00 00 01 ba 21 00 01 00 01 80 1b 91 00 00 01 bb  b'\x00\x00\x01\xba!\x00\x01\x00\x01\x80\x1b\x91\x00\x00\x01\xbb'

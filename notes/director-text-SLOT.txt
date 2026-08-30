@@ -1,0 +1,56 @@
+file            : 883/dati/SLOT.DXR
+container at    : offset 0
+magic           : XFIR  (little-endian lengths, tags byte-reversed)
+declared length : 6053226  (file has 6053234 bytes from that offset)
+codec tag       : MV93
+imap entries    : 1   file version field: 1406
+mmap at         : offset 44
+mmap props/entry: 24 / 20 bytes
+mmap used/max   : 3624 / 5166
+
+=== STXT chunks: 15 ===
+--- STXT 3306 (4 bytes)
+play
+
+--- STXT 3381 (11 bytes)
+Inizializza
+
+--- STXT 3382 (6 bytes)
+apreCD
+
+--- STXT 3383 (8 bytes)
+chiudeCD
+
+--- STXT 3385 (2 bytes)
+10
+
+--- STXT 3386 (151 bytes)
+1: 00:04:05.162: 00:03:54.723: 00:04:43.414: 00:03:42.495: 00:04:33.416: 00:03:35.357: 00:03:29.418: 00:04:52.569: 00:05:31.1410: 00:04:32.15
+
+--- STXT 3387 (6 bytes)
+161316
+
+--- STXT 3388 (5 bytes)
+prova
+
+--- STXT 3390 (1 bytes)
+0
+
+--- STXT 3392 (1 bytes)
+0
+
+--- STXT 3393 (1 bytes)
+0
+
+--- STXT 3394 (1 bytes)
+2
+
+--- STXT 3395 (4 bytes)
+open
+
+--- STXT 3396 (1 bytes)
+2
+
+--- STXT 3607 (3 bytes)
+xxx
+

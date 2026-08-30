@@ -1,0 +1,84 @@
+############ JACKET01.00A payload
+==========================================================================
+_work/cdxa/A.mpg   16268 bytes
+==========================================================================
+-- container
+   packs                       7
+   system headers              1
+   bytes not at a start code   0
+   padding stream bytes        2515
+   ISO 11172 end code          True
+   mux rate                    3528 x 50 = 176400 byte/s = 1411200 bit/s (x7)
+   pack spacing                2324 bytes (x6)
+   stream 0xE1 STD buffer      47104 bytes
+   SCR span                    0.08 s
+
+-- stream 0xE1  video  13544 bytes, 6 packets
+   352x288  aspect code 8 = 0.9157 (4:3, 625 line)  25.000 fps  104857200 bit/s  VBV 7 x 2048 B  constrained=0   (x1 sequence headers)
+   pictures                    1
+     I                         1  (100.00 %)
+   GOP headers                 1
+   pictures per GOP            1.00
+   closed GOPs                 0 / 1
+   broken-link GOPs            1
+   first GOP time code         00:00:00:01
+   last GOP time code          00:00:00:01
+   duration from frame count   0.04 s
+
+
+############ JACKET01.00L payload
+==========================================================================
+_work/cdxa/L.mpg   32536 bytes
+==========================================================================
+-- container
+   packs                       14
+   system headers              1
+   bytes not at a start code   0
+   padding stream bytes        2923
+   ISO 11172 end code          True
+   mux rate                    3528 x 50 = 176400 byte/s = 1411200 bit/s (x14)
+   pack spacing                2324 bytes (x13)
+   stream 0xE1 STD buffer      29696 bytes
+   SCR span                    0.17 s
+
+-- stream 0xE1  video  29208 bytes, 13 packets
+   704x576  aspect code 8 = 0.9157 (4:3, 625 line)  25.000 fps  104857200 bit/s  VBV 15 x 2048 B  constrained=0   (x1 sequence headers)
+   pictures                    1
+     I                         1  (100.00 %)
+   GOP headers                 1
+   pictures per GOP            1.00
+   closed GOPs                 0 / 1
+   broken-link GOPs            1
+   first GOP time code         00:00:00:01
+   last GOP time code          00:00:00:01
+   duration from frame count   0.04 s
+
+
+############ JACKET01.00P payload
+==========================================================================
+_work/cdxa/P.mpg   6972 bytes
+==========================================================================
+-- container
+   packs                       3
+   system headers              1
+   bytes not at a start code   0
+   padding stream bytes        3229
+   ISO 11172 end code          True
+   mux rate                    3528 x 50 = 176400 byte/s = 1411200 bit/s (x3)
+   pack spacing                2324 bytes (x2)
+   stream 0xE1 STD buffer      47104 bytes
+   SCR span                    0.03 s
+
+-- stream 0xE1  video  3646 bytes, 2 packets
+   176x144  aspect code 8 = 0.9157 (4:3, 625 line)  25.000 fps  104857200 bit/s  VBV 2 x 2048 B  constrained=0   (x1 sequence headers)
+   pictures                    1
+     I                         1  (100.00 %)
+   GOP headers                 1
+   pictures per GOP            1.00
+   closed GOPs                 0 / 1
+   broken-link GOPs            1
+   first GOP time code         00:00:00:01
+   last GOP time code          00:00:00:01
+   duration from frame count   0.04 s
+
+

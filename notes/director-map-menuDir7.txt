@@ -1,0 +1,50 @@
+file            : 883/dati/menuDir7.dxr
+container at    : offset 0
+magic           : XFIR  (little-endian lengths, tags byte-reversed)
+declared length : 15321562  (file has 15321569 bytes from that offset)
+codec tag       : MV93
+imap entries    : 1   file version field: 1406
+mmap at         : offset 44
+mmap props/entry: 24 / 20 bytes
+mmap used/max   : 3020 / 3444
+
+=== chunk census by tag ===
+tag        count          bytes    share
+-------- ------- -------------- --------
+BITD         230       14925673   97.45%
+sndS           3         117668    0.77%
+XMED           5          88735    0.58%
+mmap           1          68904    0.45%
+VWSC           1          31260    0.20%
+Lscr         106          28756    0.19%
+CASt         337          28026    0.18%
+FXmp           1           6655    0.04%
+KEY*           1           4056    0.03%
+Lnam           2           3675    0.02%
+SCVW           7           2492    0.02%
+CAS*           2           2008    0.01%
+CLUT           1           1536    0.01%
+Lctx           2           1524    0.01%
+Sord           1           1368    0.01%
+XTRl           1           1278    0.01%
+Fmap           2            692    0.00%
+sndH           3            300    0.00%
+VWLB           1            174    0.00%
+VWFI           1            158    0.00%
+Cinf           2            108    0.00%
+MCsL           1             92    0.00%
+DRCF           1             84    0.00%
+SCRF           3             72    0.00%
+FCOL           1             56    0.00%
+VERS           1             52    0.00%
+cupt           1             40    0.00%
+imap           1             24    0.00%
+free        2293              0    0.00%
+junk           4              0    0.00%
+snd            3              0    0.00%
+-------- ------- -------------- --------
+TOTAL       3019       15315466  100.00%
+
+entry 0 (the outer container) declares 15321562 bytes and is excluded above.
+free/junk entries : 2297 of 3019 (76.1% of the map is dead space)
+chunk bytes + headers: 15321218 of 15321569 file bytes (100.00%)

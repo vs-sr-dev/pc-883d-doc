@@ -1,0 +1,26 @@
+file            : 883/dati/VRMAC.DXR
+container at    : offset 0
+magic           : XFIR  (little-endian lengths, tags byte-reversed)
+declared length : 930316  (file has 930324 bytes from that offset)
+codec tag       : MV93
+imap entries    : 1   file version field: 1406
+mmap at         : offset 44
+mmap props/entry: 24 / 20 bytes
+mmap used/max   : 712 / 1021
+
+=== STXT chunks: 5 ===
+--- STXT 666 (8 bytes)
+Pan Left
+
+--- STXT 667 (9 bytes)
+Pan Right
+
+--- STXT 668 (5 bytes)
+63.47
+
+--- STXT 670 (7 bytes)
+Pick Up
+
+--- STXT 671 (8 bytes)
+Put Down
+

@@ -1,0 +1,82 @@
+# ---------------------------------------------------------------------------
+# Nothing from the disc goes in this repository.
+#
+# The source material is a copied file tree, not an image, and it is 222 MB of
+# other people's copyrighted work: an album's multimedia track, Microsoft's
+# Internet Explorer 5 redistributables, Macromedia's Shockwave runtimes and
+# nineteen QuickTime movies. This repo holds documents, notes and tools only.
+#
+# Belt and braces: the whole source tree is ignored by name FIRST, and then the
+# extension patterns are repeated in case anything is ever copied elsewhere in
+# the working directory.
+# ---------------------------------------------------------------------------
+
+# The source tree itself, and scratch space
+/883/
+_work/
+extract/
+prompt.txt
+__pycache__/
+*.pyc
+
+# ---------------------------------------------------------------------------
+# Asset extensions.
+#
+# CAREFUL: *.txt is deliberately NOT here. notes/*.txt is the saved output of
+# every tool run the documents cite, and it MUST be committed. The two disc
+# files that happen to be .txt are ignored by name, immediately below.
+# ---------------------------------------------------------------------------
+*.mov
+*.Mov
+*.MOV
+*.dxr
+*.DXR
+*.dir
+*.dcr
+*.cst
+*.swf
+*.x32
+*.X32
+*.cab
+*.CAB
+*.sea
+*.exe
+*.EXE
+*.dll
+*.DLL
+*.jpg
+*.JPG
+*.jpeg
+*.bmp
+*.BMP
+*.png
+*.ico
+*.compressed
+*.ivr
+*.IVR
+*.cdp
+*.CDP
+*.ini
+*.INI
+*.dat
+*.DAT
+*.isk
+*.ins
+
+# ---------------------------------------------------------------------------
+# Disc files ignored BY NAME because their extension is one we need to keep.
+# ---------------------------------------------------------------------------
+LEGGIMI.TXT
+leggimi.txt
+moreinfo.txt
+MOREINFO.TXT
+AUTORUN.INF
+autorun.inf
+SUB_INFO.en
+
+# ---------------------------------------------------------------------------
+# PICTURES/ holds JACKET01.00A / .00J / .00L / .00P -- images with extensions
+# no sane glob would catch. Ignore the directory by name; do not guess a glob.
+# ---------------------------------------------------------------------------
+PICTURES/
+CDPLUS/

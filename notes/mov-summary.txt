@@ -1,0 +1,27 @@
+file                               bytes    first  duration video      audio              mvhd created
+---------------------------- ----------- -------- --------- ---------- ------------------ -------------------
+883mach.Mov                      6130519     moov    12.00s rle        QDMC               1998-09-23 20:16:50
+H883D1.Mov                       3607178     moov    10.80s rle        QDMC               1998-09-26 12:36:45
+H883D2.Mov                       3824182     moov    12.00s rle        QDMC               1998-09-25 11:40:56
+H883D3.Mov                       6805085     moov    20.00s rle        QDMC               1998-09-26 13:11:29
+HIntro.Mov                       8573755     mdat    16.00s rle        twos               1998-09-24 20:35:10
+Hexit.Mov                        4399445     moov     8.80s rle        QDMC               1998-09-26 12:05:01
+Hfoto.Mov                        4732100     moov     9.00s rle        QDMC               1998-09-23 22:45:27
+Hpuls.Mov                        6906472     moov    12.90s rle        QDMC               1998-09-23 22:33:43
+I01web.mov                       2674855     moov    47.23s SVQ1       QDMC               1998-09-30 11:18:21
+I02tras.mov                      3164133     moov    63.76s SVQ1       QDMC               1999-09-20 13:03:56
+I03bar.mov                       1941576     moov    38.48s SVQ1       QDMC               1999-09-20 14:02:15
+I04canz.mov                      4326761     moov    88.88s SVQ1       QDMC               1998-09-20 19:19:03
+I05timid.mov                      966909     moov    19.04s SVQ1       QDMC               1999-09-20 17:37:05
+I06mill.mov                      1743872     moov    34.88s SVQ1       QDMC               1999-09-20 13:34:27
+VIDEO_01.mov                    22209674     moov   236.30s SVQ1       QDMC               1998-09-26 10:51:14
+VIDEO_02.mov                    33439199     moov   245.59s SVQ1       QDMC               1999-09-24 03:07:50
+monAzz.mov                       1045184     moov     3.60s rle                           1998-09-18 17:07:16
+monGia.mov                       1019855     moov     3.60s rle                           1998-09-18 17:07:43
+monVer.mov                        943394     moov     3.60s rle                           1998-09-18 17:08:07
+
+files                 : 19
+fast-start (moov 1st) : 18
+not fast-start        : 1
+total bytes           : 118454148
+total duration        : 886.45 s = 14.77 min

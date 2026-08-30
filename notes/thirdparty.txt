@@ -1,0 +1,52 @@
+DENOMINATOR
+  data track, as copied : 222271591 bytes in 142 files
+  audio session         : NOT PRESENT in this material
+  whole disc            : unknown; every share below is over the
+                          data track only, and is therefore an
+                          upper bound on the whole-disc share.
+
+TIER 1 -- redistributed third-party installers
+path prefix                                          bytes    share
+---------------------------------------------- ----------- --------
+dati/install/win32/  (76 files)                   40956564  18.426%   Microsoft Internet Explorer 5 (Italian, Tiscali-branded)
+dati/install/ie45.sea  (1 files)                  14493531   6.521%   Microsoft Internet Explorer 4.5 for Macintosh
+dati/install/qtime30.exe  (1 files)                7198006   3.238%   Apple QuickTime 3 installer, Windows
+dati/install/macintosh/  (5 files)                 6037440   2.716%   Apple QuickTime 3 installer, Macintosh
+dati/install/cdsetup.exe  (1 files)                  11680   0.005%   Microsoft IE setup stub
+dati/install/autorun.inf  (1 files)                     51   0.000%   Microsoft IE setup stub
+---------------------------------------------- ----------- --------
+TIER 1 TOTAL                                      68697272  30.907%
+
+TIER 2 -- engine runtime shipped inside the product
+file                                                 bytes    share
+---------------------------------------------- ----------- --------
+dati/xtras/RVRPLAY.X32                             1069056   0.481%   Live Picture / RealVR Xtra
+xtras/CDPRO.X32                                      76800   0.035%   Penworks CD Pro Xtra
+xtras/FileIo.x32                                     25088   0.011%   Macromedia FileIO Xtra
+883.exe [runtime part]                             2585248   1.163%   Director runtime (of 2638704 total; 53456 bytes are the embedded movie)
+dati/VR.EXE [runtime part]                         1695717   0.763%   Director runtime (of 2634801 total; 939084 bytes are the embedded movie)
+---------------------------------------------- ----------- --------
+TIER 2 TOTAL                                       5451909   2.453%
+
+REPORTED SEPARATELY -- mixed, not split
+dati/install/883d.exe                              3811012   1.715%   MindVision VISE stub + Activeworlds client payload (not split)
+
+TIER 3 -- authored content
+  files                 : 51
+  bytes                 : 144311398  (includes 992540 bytes of embedded
+                          Director movie recovered from the projectors)
+  share of data track   : 64.926 %
+
+SUMMARY (denominator: 222271591 bytes of data track)
+  tier 1 redistributed  :    68697272    30.907 %
+  tier 2 engine runtime :     5451909     2.453 %
+  883d.exe (mixed)      :     3811012     1.715 %
+  tier 3 authored       :   144311398    64.926 %
+  ------------------------------------------------------
+  checksum              :   222271591   100.000 %
+
+  'somebody else's software', tiers 1+2  : 33.360 % of the data track
+  the same, counting 883d.exe as well    : 35.074 %
+
+  For comparison with the briefing's starting figure: the whole of
+  dati/install is 72508284 bytes = 32.621 % of the data track.

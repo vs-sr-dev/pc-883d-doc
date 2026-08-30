@@ -1,0 +1,140 @@
+==========================================================================
+883/dati/menuDir7.dxr
+==========================================================================
+--- XMED id 2832, 2061 bytes, 19 text runs
+FFFF0000000600040001
+00000000005200000000
+00010000003700000001
+00020000022300000000
+21D,Per entrare nel mondo virtuale 883D
+
+Grazie al software contenuto in questo CD è possibile entrare nel mondo tridimensionale degli 883 semplicemente installando ed eseguendo  il programma Active World 883 e collegandosi ad Internet. 
+
+Se non disponete già di un abbonamento ad Internet potete utilizzare quello che vi regaliamo, sempre in questo CD, in collaborazione con Tiscali Free Net.
+
+Informazioni continuamente aggiornate sulla vita del mondo 883D ed eventuali aggiornamenti del software li potete trovare all
+indirizzo www.883d.com
+
+
+00040000001600000004
+00050000001700000004
+00060000010A00000005
+00070000007E00000003
+00080000015500000002
+00090000001500000002
+000A0000001500000002
+000B0000000500000002
+000C0000001700000001
+000F0000002100000000
+00130000007E00000000
+01280000000C00000001
+01290000000C00000001
+
+--- XMED id 2833, 45925 bytes, 19 text runs
+FFFF0000000600040001
+00000000005D00000000
+00010000003B00000001
+00020000037500000000
+36F,Cos'è ActiveWorlds 883?
+
+Per visionare le solite pagine internet siete abituati ad utilizzare un client, ovvero un programma come Internet Explorer o Netscape in grado di interpretare le pagine html e di visualizzarle sul vostro schermo. 
+Per poter accedere invece al nostro MONDO 883D è necessario un client diverso, chiamato ActiveWorlds 883. Cliccando sul pulsante "INSTALLAZIONE" il programma verrà copiato nel vostro computer. 
+Terminata l'installazione attivate il collegamento del modem alla rete e avviate il programma cliccando sull'icona "883D" presente sul vostro Desktop.
+Vi troverete così ad entrare nel MONDO 883D come turista:sarà sufficiente inserire nelle caselle il nome che si desidera usare in rete e la vostra e.mail. 
+Successivamente potrete ottenere la cittadinanaza di 883D compilando il modulo di registrazione che trovate alla destra della finestra 3D.
+
+00040000001000000003
+00050000001C00000005
+00060000010B00000005
+0007000000C000000004
+00080000015500000002
+00090000001700000002
+000A0000001700000002
+000B0000000500000002
+000C0000001400000001
+000F0000002100000000
+00130000007E00000000
+01280000000C00000001
+01290000000C00000001
+FFFE0000000600040001
+
+--- XMED id 2834, 36610 bytes, 21 text runs
+FFFF0000000600040001
+00000000006100000000
+00010000003A00000001
+0002000002D100000000
+2CB,Per Muoversi nel mondo 3D
+Una volta collegati vedrete il MONDO 883D attraverso gli occhi del vostro Avatar.
+AVATAR è il termine usato per definire il personaggio 3D che vi rappresenta in rete.
+Potete sceglierne uno nella libreria di personaggi disponibili e vedervi camminare scegliendo la visuale in terza persona.
+Si cammina usando le frecce della tastiera o il mouse, mentre con i tasti "+" e "
+" rispettivamente si "vola" verso l
+alto o si scende in basso.
+Potete percorrere strade, vedere case, locali e quant'altro, incontrando sul vostro cammino altri utenti, rappresentati dal proprio avatar (il personaggio al quale si possono far compiere diverse azioni come ballare, salutare, disperarsi, esultare... ). 
+00040000001500000004
+00050000000B00000002
+00060000017900000007
+00070000006000000002
+00080000015500000002
+00090000001500000002
+000A0000001500000002
+000B0000000500000002
+000C0000001C00000002
+000F0000002100000000
+00130000007E00000000
+01280000000C00000001
+01290000000C00000001
+FFFE0000000600040001
+
+--- XMED id 2835, 2397 bytes, 18 text runs
+FFFF0000000600040001
+00000000005200000000
+00010000003700000001
+00020000036800000000
+362,Per comunicare nel mondo 3d
+Per parlare con gli altri dovrete semplicemente scrivere il messaggio nelle area di chat in basso. Il testo apparirà sopra la testa del vostro avatar.
+Se volete arrivare velocemente nella parte del mondo che più vi attira, potete usare il teletrasporto. Dovete  inserire le coordinate del luogo dove volete essere rimaterializzati. 
+È possibile memorizzare i propri posti preferiti del MONDO 883 inserendoli nella lista sempre presente nel menu di teletrasporto. Cliccando invece con il tasto destro sugli avatar che incrociate e con cui chattate potete creare una rubrica di contatti utile per saper chi è in linea in quel momento, per raggiungerlo o per inviare telegrammi. I telegrammi sono un sistema di posta interna al mondo 3d che vi permette di  comunicare con gli altri utenti, siano essi collegati o scollegati in quel momento.
+
+00040000001600000004
+00050000001100000003
+00060000014000000006
+00070000005900000002
+00080000015500000002
+00090000001500000002
+000A0000001500000002
+000B0000000500000002
+000C0000001700000001
+000F0000002100000000
+00130000007E00000000
+01280000000C00000001
+01290000000C00000001
+
+--- XMED id 2852, 1742 bytes, 18 text runs
+FFFF0000000600040001
+00000000005200000000
+00010000003800000001
+00020000029900000000
+293,883, in collaborazione con Tiscali, regalano in questo disco tutto il necessario per poter utilizzare internet.
+
+Tiscali ha introdotto in Italia la nuova via che si sta imponendo velocemente in Europa per abbattere i costi di Internet: l'accesso è libero, si elimina del tutto la spesa per l'abbonamento e rimane solo il costo della telefonata urbana. 
+
+Cliccando sul pulsante di installazione tutti i programmi necessari verranno caricati sul vostro computer.
+
+Dopo l'installazione avviate l'applicazione Microsoft Internet Explorer 5.0 personalizzata per 883 e seguite le istruzioni contenute nella pagina che si aprirà automaticamente.
+
+Buona Navigazione
+00040000001100000003
+00050000000A00000002
+00060000005F00000002
+00070000002400000001
+0008000000AF00000001
+00090000001500000002
+000A0000001500000002
+000B0000000500000002
+000C0000001E00000002
+000F0000002100000000
+00130000007E00000000
+01280000000C00000001
+01290000000C00000001
+

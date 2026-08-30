@@ -1,0 +1,49 @@
+embedded Director containers found: 1
+    [0] offset 2585248      magic XFIR codec 39VM
+
+file            : 883/883.exe
+container at    : offset 2585248
+magic           : XFIR  (little-endian lengths, tags byte-reversed)
+declared length : 53444  (file has 53456 bytes from that offset)
+codec tag       : MV93
+imap entries    : 1   file version field: 1406
+mmap at         : offset 2585292
+mmap props/entry: 24 / 20 bytes
+mmap used/max   : 164 / 202
+
+=== Lscr chunks: 11 ===
+total bytecode bytes : 2062
+handlers, total      : 10
+largest script       : 282 bytes
+
+literal tables self-consistent (off + 8*count == dataOff): 11 of 11
+string-literal data bytes : 150
+
+id         bytes  hndlr  props  globs  literals  strings
+131          216      1      0      0         1        1
+132          282      1      0      0         4        4
+133          214      1      0      0         1        1
+134          180      1      0      0         0        0
+135           92      0      0      0         0        0
+136          214      1      0      0         1        1
+137          178      1      0      0         0        0
+138          244      1      0      0         2        2
+139          148      1      0      0         0        0
+140          150      1      0      0         0        0
+141          144      1      0      0         0        0
+
+=== literal pools ===
+--- Lscr 131 (1 literals)
+    dati\MenuDir7.dir
+--- Lscr 132 (4 literals)
+    Macintosh,PowerPC
+    Macintosh,68K
+    shared:
+    shared\
+--- Lscr 133 (1 literals)
+    Migliaia
+--- Lscr 136 (1 literals)
+    dati\install\qtime30.exe
+--- Lscr 138 (2 literals)
+    Start
+    Setup

@@ -1,0 +1,255 @@
+file            : 883/dati/flash\1.swf
+size            : 47834 bytes
+signature       : FWS  (uncompressed)
+version         : 4
+declared length : 47834   (file is 47834; match)
+stage RECT      : nbits 14, twips x 0..5100 y 0..2060
+stage size      : 255.0 x 103.0 px
+frame rate      : 10.000 fps  (8.8 fixed: 10 + 0/256)
+frame count     : 229   -> 22.90 s at that rate
+tags            : 575, 46364 bytes of tag payload
+    ShowFrame              229
+    PlaceObject2           225
+    RemoveObject2          44
+    DoAction               27
+    DefineText             19
+    DefineMorphShape       13
+    DefineShape            10
+    DefineFont             2
+    DefineFontInfo         2
+    SetBackgroundColor     1
+    DefineBitsJPEG2        1
+    DefineShape2           1
+    End                    1
+
+file            : 883/dati/flash\10.swf
+size            : 34107 bytes
+signature       : FWS  (uncompressed)
+version         : 4
+declared length : 34107   (file is 34107; match)
+stage RECT      : nbits 14, twips x 0..5100 y 0..2060
+stage size      : 255.0 x 103.0 px
+frame rate      : 12.000 fps  (8.8 fixed: 12 + 0/256)
+frame count     : 325   -> 27.08 s at that rate
+tags            : 537, 32541 bytes of tag payload
+    ShowFrame              325
+    PlaceObject2           87
+    DoAction               61
+    DefineText             52
+    RemoveObject2          5
+    SetBackgroundColor     1
+    DefineBitsJPEG2        1
+    DefineShape            1
+    DefineShape2           1
+    DefineFont             1
+    DefineFontInfo         1
+    End                    1
+
+file            : 883/dati/flash\2.swf
+size            : 20754 bytes
+signature       : FWS  (uncompressed)
+version         : 4
+declared length : 20754   (file is 20754; match)
+stage RECT      : nbits 14, twips x 0..5100 y 0..2060
+stage size      : 255.0 x 103.0 px
+frame rate      : 10.000 fps  (8.8 fixed: 10 + 0/256)
+frame count     : 317   -> 31.70 s at that rate
+tags            : 584, 19246 bytes of tag payload
+    ShowFrame              317
+    PlaceObject2           173
+    DoAction               46
+    DefineText             30
+    RemoveObject2          12
+    SetBackgroundColor     1
+    DefineBitsJPEG2        1
+    DefineShape            1
+    DefineFont             1
+    DefineFontInfo         1
+    End                    1
+
+file            : 883/dati/flash\3.swf
+size            : 31802 bytes
+signature       : FWS  (uncompressed)
+version         : 4
+declared length : 31802   (file is 31802; match)
+stage RECT      : nbits 14, twips x 0..5100 y 0..2060
+stage size      : 255.0 x 103.0 px
+frame rate      : 10.000 fps  (8.8 fixed: 10 + 0/256)
+frame count     : 240   -> 24.00 s at that rate
+tags            : 483, 30556 bytes of tag payload
+    ShowFrame              240
+    PlaceObject2           163
+    DoAction               37
+    DefineText             24
+    RemoveObject2          13
+    SetBackgroundColor     1
+    DefineBitsJPEG2        1
+    DefineShape            1
+    DefineFont             1
+    DefineFontInfo         1
+    End                    1
+
+file            : 883/dati/flash\4.swf
+size            : 13254 bytes
+signature       : FWS  (uncompressed)
+version         : 4
+declared length : 13254   (file is 13254; match)
+stage RECT      : nbits 14, twips x 0..5100 y 0..2060
+stage size      : 255.0 x 103.0 px
+frame rate      : 12.000 fps  (8.8 fixed: 12 + 0/256)
+frame count     : 267   -> 22.25 s at that rate
+tags            : 460, 11958 bytes of tag payload
+    ShowFrame              267
+    PlaceObject2           91
+    DoAction               45
+    DefineText             39
+    RemoveObject2          11
+    DefineShape            2
+    SetBackgroundColor     1
+    DefineBitsJPEG2        1
+    DefineFont             1
+    DefineFontInfo         1
+    End                    1
+
+file            : 883/dati/flash\5.swf
+size            : 28542 bytes
+signature       : FWS  (uncompressed)
+version         : 4
+declared length : 28542   (file is 28542; match)
+stage RECT      : nbits 14, twips x 0..5100 y 0..2060
+stage size      : 255.0 x 103.0 px
+frame rate      : 12.000 fps  (8.8 fixed: 12 + 0/256)
+frame count     : 233   -> 19.42 s at that rate
+tags            : 609, 26988 bytes of tag payload
+    PlaceObject2           261
+    ShowFrame              233
+    DoAction               41
+    RemoveObject2          34
+    DefineText             31
+    DefineShape            3
+    SetBackgroundColor     1
+    DefineBitsJPEG2        1
+    DefineFont             1
+    DefineFontInfo         1
+    DefineSprite           1
+    End                    1
+
+file            : 883/dati/flash\6.swf
+size            : 19610 bytes
+signature       : FWS  (uncompressed)
+version         : 4
+declared length : 19610   (file is 19610; match)
+stage RECT      : nbits 14, twips x 0..5100 y 0..2060
+stage size      : 255.0 x 103.0 px
+frame rate      : 12.000 fps  (8.8 fixed: 12 + 0/256)
+frame count     : 208   -> 17.33 s at that rate
+tags            : 376, 18582 bytes of tag payload
+    ShowFrame              208
+    PlaceObject2           100
+    DoAction               32
+    DefineText             28
+    RemoveObject2          2
+    SetBackgroundColor     1
+    DefineBitsJPEG2        1
+    DefineShape            1
+    DefineFont             1
+    DefineFontInfo         1
+    End                    1
+
+file            : 883/dati/flash\7.swf
+size            : 12516 bytes
+signature       : FWS  (uncompressed)
+version         : 4
+declared length : 12516   (file is 12516; match)
+stage RECT      : nbits 14, twips x 0..5100 y 0..2060
+stage size      : 255.0 x 103.0 px
+frame rate      : 12.000 fps  (8.8 fixed: 12 + 0/256)
+frame count     : 151   -> 12.58 s at that rate
+tags            : 273, 11786 bytes of tag payload
+    ShowFrame              151
+    PlaceObject2           77
+    DoAction               24
+    DefineText             13
+    RemoveObject2          2
+    SetBackgroundColor     1
+    DefineBitsJPEG2        1
+    DefineShape            1
+    DefineFont             1
+    DefineFontInfo         1
+    End                    1
+
+file            : 883/dati/flash\8.swf
+size            : 16472 bytes
+signature       : FWS  (uncompressed)
+version         : 4
+declared length : 16472   (file is 16472; match)
+stage RECT      : nbits 14, twips x 0..5100 y 0..2060
+stage size      : 255.0 x 103.0 px
+frame rate      : 12.000 fps  (8.8 fixed: 12 + 0/256)
+frame count     : 193   -> 16.08 s at that rate
+tags            : 390, 15476 bytes of tag payload
+    ShowFrame              193
+    PlaceObject2           134
+    DoAction               25
+    DefineText             20
+    RemoveObject2          12
+    SetBackgroundColor     1
+    DefineBitsJPEG2        1
+    DefineShape            1
+    DefineFont             1
+    DefineFontInfo         1
+    End                    1
+
+file            : 883/dati/flash\9.swf
+size            : 14918 bytes
+signature       : FWS  (uncompressed)
+version         : 4
+declared length : 14918   (file is 14918; match)
+stage RECT      : nbits 14, twips x 0..5100 y 0..2060
+stage size      : 255.0 x 103.0 px
+frame rate      : 12.000 fps  (8.8 fixed: 12 + 0/256)
+frame count     : 258   -> 21.50 s at that rate
+tags            : 394, 13882 bytes of tag payload
+    ShowFrame              258
+    PlaceObject2           72
+    DoAction               29
+    DefineText             24
+    RemoveObject2          5
+    SetBackgroundColor     1
+    DefineBitsJPEG2        1
+    DefineShape            1
+    DefineFont             1
+    DefineFontInfo         1
+    End                    1
+
+file            : 883/dati/flash\null.swf
+size            : 29 bytes
+signature       : FWS  (uncompressed)
+version         : 4
+declared length : 29   (file is 29; match)
+stage RECT      : nbits 14, twips x 0..5100 y 0..2060
+stage size      : 255.0 x 103.0 px
+frame rate      : 12.000 fps  (8.8 fixed: 12 + 0/256)
+frame count     : 1   -> 0.08 s at that rate
+tags            : 3, 3 bytes of tag payload
+    SetBackgroundColor     1
+    ShowFrame              1
+    End                    1
+
+=== summary ===
+file              bytes  ver       stage     fps frames   tags
+1.swf             47834    4     255x103   10.00    229    575
+10.swf            34107    4     255x103   12.00    325    537
+2.swf             20754    4     255x103   10.00    317    584
+3.swf             31802    4     255x103   10.00    240    483
+4.swf             13254    4     255x103   12.00    267    460
+5.swf             28542    4     255x103   12.00    233    609
+6.swf             19610    4     255x103   12.00    208    376
+7.swf             12516    4     255x103   12.00    151    273
+8.swf             16472    4     255x103   12.00    193    390
+9.swf             14918    4     255x103   12.00    258    394
+null.swf             29    4     255x103   12.00      1      3
+
+distinct SWF versions : [4]
+distinct stage sizes  : ['255x103']
+distinct frame rates  : [10.0, 12.0]

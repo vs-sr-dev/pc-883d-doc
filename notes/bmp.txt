@@ -1,0 +1,30 @@
+file             : 883/dati/install/win32/it/bin/back.bmp
+size             : 193858 bytes
+signature        : b'BM'
+declared size    : 193858   == actual
+reserved         : 0, 0
+pixel data at    : 1078
+DIB header size  : 40
+dimensions       : 539 x 357, 8 bpp, 1 plane(s)
+compression      : 0 BI_RGB (none)
+palette entries  : 0 used, 0 important
+row stride       : 540   (539 * 8 bits rounded up to 4 bytes)
+pixel bytes      : 192780
+biSizeImage      : 192780   == computed
+pixel offset + pixels : 193858   file is 193858   exact
+
+file             : 883/dati/install/win32/it/bin/btns.bmp
+size             : 22318 bytes
+signature        : b'BM'
+declared size    : 22318   == actual
+reserved         : 0, 0
+pixel data at    : 1078
+DIB header size  : 40
+dimensions       : 177 x 118, 8 bpp, 1 plane(s)
+compression      : 0 BI_RGB (none)
+palette entries  : 256 used, 256 important
+row stride       : 180   (177 * 8 bits rounded up to 4 bytes)
+pixel bytes      : 21240
+biSizeImage      : 21240   == computed
+pixel offset + pixels : 22318   file is 22318   exact
+

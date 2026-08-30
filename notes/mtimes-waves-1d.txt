@@ -1,0 +1,190 @@
+=== production waves (gap threshold 86400 s = 24.0 h) ===
+
+wave 1   1996-10-08 22:41:22 .. 1996-10-08 22:41:22    1 files       1069056 bytes    0.48%
+wave 2   1997-05-30 14:00:00 .. 1997-05-30 14:00:00    1 files             0 bytes    0.00%
+wave 3   1997-08-15 14:00:00 .. 1997-08-15 14:00:00    1 files             0 bytes    0.00%
+wave 4   1998-01-14 14:33:38 .. 1998-01-14 14:33:38    1 files       7198006 bytes    3.24%
+wave 5   1998-03-11 16:54:22 .. 1998-03-11 16:54:26    9 files         27284 bytes    0.01%
+wave 6   1998-03-26 13:00:00 .. 1998-03-26 13:00:00    2 files       6033146 bytes    2.71%
+wave 7   1998-03-28 13:00:00 .. 1998-03-28 13:00:00    1 files          4294 bytes    0.00%
+wave 8   1998-04-15 20:54:44 .. 1998-04-15 21:34:44    3 files        221713 bytes    0.10%
+wave 9   1998-09-08 20:10:02 .. 1998-09-08 20:49:00   58 files      39466994 bytes   17.76%
+wave 10  1998-09-18 19:07:20 .. 1998-09-18 19:08:18    3 files       3008433 bytes    1.35%
+wave 11  1998-09-20 15:16:58 .. 1998-09-21 12:54:22   18 files      13395922 bytes    6.03%
+wave 12  1998-09-23 04:39:04 .. 1998-09-27 08:51:56   24 files     116270787 bytes   52.31%
+wave 13  1999-09-17 18:38:00 .. 1999-09-17 18:38:00    1 files      14493531 bytes    6.52%
+wave 14  1999-09-30 19:09:51 .. 1999-09-30 19:33:11   12 files      20897338 bytes    9.40%
+wave 15  1999-10-04 20:29:36 .. 1999-10-04 21:13:54    7 files        185087 bytes    0.08%
+
+--- wave 1 (1 files) ---
+    1996-10-08 22:41:22      1069056  dati/xtras/RVRPLAY.X32
+
+--- wave 2 (1 files) ---
+    1997-05-30 14:00:00            0  dati/install/Macintosh/QuickTime™ Pieces/SimpleText
+
+--- wave 3 (1 files) ---
+    1997-08-15 14:00:00            0  dati/install/Macintosh/Installer
+
+--- wave 4 (1 files) ---
+    1998-01-14 14:33:38      7198006  dati/install/qtime30.exe
+
+--- wave 5 (9 files) ---
+    1998-03-11 16:54:22         3888  dati/install/win32/it/bin/closeie.exe
+    1998-03-11 16:54:22         4432  dati/install/win32/it/bin/runisp32.exe
+    1998-03-11 16:54:26           51  dati/install/autorun.inf
+    1998-03-11 16:54:26        11680  dati/install/cdsetup.exe
+    1998-03-11 16:54:26         5984  dati/install/win32/ie.exe
+    1998-03-11 16:54:26         1078  dati/install/win32/isk3.ico
+    1998-03-11 16:54:26           55  dati/install/win32/it/bin/closeie.isk
+    1998-03-11 16:54:26           58  dati/install/win32/it/bin/icw.isk
+    1998-03-11 16:54:26           58  dati/install/win32/it/bin/isp.isk
+
+--- wave 6 (2 files) ---
+    1998-03-26 13:00:00            0  dati/install/Macintosh/Install QuickTime™
+    1998-03-26 13:00:00      6033146  dati/install/Macintosh/QuickTime™ Pieces/QuickTime™.compressed
+
+--- wave 7 (1 files) ---
+    1998-03-28 13:00:00         4294  dati/install/Macintosh/QuickTime™ READ ME
+
+--- wave 8 (3 files) ---
+    1998-04-15 20:54:44         5537  dati/install/win32/it/bin/moreinfo.txt
+    1998-04-15 21:34:42        22318  dati/install/win32/it/bin/btns.bmp
+    1998-04-15 21:34:44       193858  dati/install/win32/it/bin/back.bmp
+
+--- wave 9 (58 files) ---
+    1998-09-08 20:10:02       366656  dati/install/win32/it/bin/ie3inst.exe
+    1998-09-08 20:10:02        14448  dati/install/win32/it/bin/iecd.exe
+    1998-09-08 20:10:02         6528  dati/install/win32/it/bin/isk3ro.exe
+    1998-09-08 20:10:02         6000  dati/install/win32/it/bin/iskrun.exe
+    1998-09-08 20:10:02         5504  dati/install/win32/it/bin/readme.exe
+    1998-09-08 20:10:02        11200  dati/install/win32/it/bin/welc.exe
+    1998-09-08 20:10:18       261164  dati/install/win32/it/GSETUPNT.CAB
+    1998-09-08 20:10:30       286231  dati/install/win32/it/GSETUP95.CAB
+    1998-09-08 20:11:18      1232928  dati/install/win32/it/DCOM95.EXE
+    1998-09-08 20:11:22        82064  dati/install/win32/it/IE5COMP.EXE
+    1998-09-08 20:11:50       744614  dati/install/win32/it/SETUPNT.CAB
+    1998-09-08 20:12:38      1256727  dati/install/win32/it/IENT_S1.CAB
+    1998-09-08 20:13:40      1456455  dati/install/win32/it/IENT_S2.CAB
+    1998-09-08 20:14:38      1456455  dati/install/win32/it/IENT_S3.CAB
+    1998-09-08 20:15:30      1456455  dati/install/win32/it/IENT_S4.CAB
+    1998-09-08 20:15:32        31172  dati/install/win32/it/IENT_S5.CAB
+    1998-09-08 20:16:14       925172  dati/install/win32/it/SETUPW95.CAB
+    1998-09-08 20:17:10      1509709  dati/install/win32/it/IE_S1.CAB
+    1998-09-08 20:18:06      1456453  dati/install/win32/it/IE_S2.CAB
+    1998-09-08 20:18:56      1456453  dati/install/win32/it/IE_S3.CAB
+    1998-09-08 20:19:50      1230683  dati/install/win32/it/IE_S4.CAB
+    1998-09-08 20:19:54       160659  dati/install/win32/it/TS95.CAB
+    1998-09-08 20:20:00       163772  dati/install/win32/it/TSNT.CAB
+    1998-09-08 20:20:20       411655  dati/install/win32/it/MOBILE95.CAB
+    1998-09-08 20:20:34       387769  dati/install/win32/it/MOBILENT.CAB
+    1998-09-08 20:20:38        78092  dati/install/win32/it/ADVAUTH.CAB
+    1998-09-08 20:20:40        52427  dati/install/win32/it/MSN_AUTH.CAB
+    1998-09-08 20:21:16       363099  dati/install/win32/it/HHUPD.CAB
+    1998-09-08 20:21:28       280780  dati/install/win32/it/HELPCONT.CAB
+    1998-09-08 20:26:16      2001413  dati/install/win32/it/VMX86_01.CAB
+    1998-09-08 20:28:08      2558804  dati/install/win32/it/VMX86_02.CAB
+    1998-09-08 20:28:12         8371  dati/install/win32/it/IEDATAJA.CAB
+    1998-09-08 20:28:12        23448  dati/install/win32/it/IEJAVA.CAB
+    1998-09-08 20:28:14        83313  dati/install/win32/it/AXA2.CAB
+    1998-09-08 20:28:36       528084  dati/install/win32/it/IE4MFC40.CAB
+    1998-09-08 20:28:56       456127  dati/install/win32/it/ICW.CAB
+    1998-09-08 20:29:30       763365  dati/install/win32/it/FONTCORE.CAB
+    1998-09-08 20:29:34        72338  dati/install/win32/it/IEDATA.CAB
+    1998-09-08 20:31:06      2322361  dati/install/win32/it/MDAC_IE5.CAB
+    1998-09-08 20:31:18       210372  dati/install/win32/it/IE_EXTRA.CAB
+    1998-09-08 20:34:24       520860  dati/install/win32/it/WAB.CAB
+    1998-09-08 20:35:20      1477669  dati/install/win32/it/MAILNEWS.CAB
+    1998-09-08 20:36:48       339279  dati/install/win32/it/DXMINI.CAB
+    1998-09-08 20:36:50        35993  dati/install/win32/it/DXDDEX.CAB
+    1998-09-08 20:37:38      1166020  dati/install/win32/it/MPLAYER2.CAB
+    1998-09-08 20:37:54       406337  dati/install/win32/it/MPCDCS.CAB
+    1998-09-08 20:40:02      3294464  dati/install/win32/it/VRML2C.EXE
+    1998-09-08 20:40:34       625136  dati/install/win32/it/AXA.CAB
+    1998-09-08 20:40:40       219173  dati/install/win32/it/AXA3.CAB
+    1998-09-08 20:41:08       742446  dati/install/win32/it/VGX.CAB
+    1998-09-08 20:41:16       172073  dati/install/win32/it/AOLSUPP.CAB
+    1998-09-08 20:42:12      1480503  dati/install/win32/it/SWDIR.CAB
+    1998-09-08 20:45:00       110433  dati/install/win32/it/SWFLASH.CAB
+    1998-09-08 20:46:30       379160  dati/install/win32/it/WPIE5X86.CAB
+    1998-09-08 20:47:24      1206017  dati/install/win32/it/WEBFLDRS.CAB
+    1998-09-08 20:47:38       347033  dati/install/win32/it/VBSCRIPT.CAB
+    1998-09-08 20:48:04       642684  dati/install/win32/it/FONTSUP.CAB
+    1998-09-08 20:49:00       122394  dati/install/win32/it/IELPKAD.CAB
+
+--- wave 10 (3 files) ---
+    1998-09-18 19:07:20      1045184  dati/video/monAzz.mov
+    1998-09-18 19:07:46      1019855  dati/video/monGia.mov
+    1998-09-18 19:08:18       943394  dati/video/monVer.mov
+
+--- wave 11 (18 files) ---
+    1998-09-20 15:16:58      3164133  dati/video/I02tras.mov
+    1998-09-20 15:47:42      1743872  dati/video/I06mill.mov
+    1998-09-20 16:15:00      1941576  dati/video/I03bar.mov
+    1998-09-20 19:37:08       966909  dati/video/I05timid.mov
+    1998-09-20 21:19:20      4326761  dati/video/I04canz.mov
+    1998-09-20 23:54:08          109  dati/install/win32/it/bin/iecd.ini
+    1998-09-21 11:37:16        23523  dati/install/win32/it/bin/INSTALL.INS
+    1998-09-21 11:37:38       717079  dati/install/win32/it/BRANDING.CAB
+    1998-09-21 11:37:40          157  dati/install/win32/it/iesetup.ini
+    1998-09-21 11:37:42        16544  dati/install/win32/it/IECIF.CAB
+    1998-09-21 11:37:42       494336  dati/install/win32/it/ie5setup.exe
+    1998-09-21 11:38:14          534  dati/install/win32/locale.ini
+    1998-09-21 11:40:28           22  dati/install/win32/it/filelist.dat
+    1998-09-21 12:51:32           73  dati/Vrmedia/Monaco01.ivr
+    1998-09-21 12:52:26           73  dati/Vrmedia/Monaco05.ivr
+    1998-09-21 12:53:00           73  dati/Vrmedia/Monaco06.ivr
+    1998-09-21 12:53:42           74  dati/Vrmedia/monaco07.ivr
+    1998-09-21 12:54:22           74  dati/Vrmedia/monaco08.ivr
+
+--- wave 12 (24 files) ---
+    1998-09-23 04:39:04           29  dati/flash/null.swf
+    1998-09-23 22:10:08      6130519  dati/video/883mach.Mov
+    1998-09-24 00:27:02      6906472  dati/video/Hpuls.Mov
+    1998-09-24 00:38:44      4732100  dati/video/Hfoto.Mov
+    1998-09-24 05:14:14     33439199  dati/video/VIDEO_02.mov
+    1998-09-24 15:04:22      3811012  dati/install/883d.exe
+    1998-09-24 22:32:30      8573755  dati/video/HIntro.Mov
+    1998-09-25 13:34:04      3824182  dati/video/H883D2.Mov
+    1998-09-25 18:48:46       408555  dati/Vrmedia/Monaco01.JPG
+    1998-09-25 18:51:30       365415  dati/Vrmedia/Monaco05.JPG
+    1998-09-25 19:03:14       480100  dati/Vrmedia/Monaco06.JPG
+    1998-09-25 19:08:44       457140  dati/Vrmedia/monaco07.JPG
+    1998-09-25 19:20:00       423081  dati/Vrmedia/monaco08.JPG
+    1998-09-26 12:44:38     22209674  dati/video/VIDEO_01.mov
+    1998-09-26 13:58:02      4399445  dati/video/Hexit.Mov
+    1998-09-26 14:29:46      3607178  dati/video/H883D1.Mov
+    1998-09-26 14:52:48      2634801  dati/VR.EXE
+    1998-09-26 15:11:33      6805085  dati/video/H883D3.Mov
+    1998-09-27 03:04:16        12516  dati/flash/7.swf
+    1998-09-27 04:31:16        34107  dati/flash/10.swf
+    1998-09-27 05:38:24        19610  dati/flash/6.swf
+    1998-09-27 06:35:36        13254  dati/flash/4.swf
+    1998-09-27 08:51:48      6053234  dati/SLOT.DXR
+    1998-09-27 08:51:56       930324  dati/VRMAC.DXR
+
+--- wave 13 (1 files) ---
+    1999-09-17 18:38:00     14493531  dati/install/ie45.sea
+
+--- wave 14 (12 files) ---
+    1999-09-30 19:09:51      2638704  883.exe
+    1999-09-30 19:09:51            0  AUTORUN.INF
+    1999-09-30 19:09:53        76800  xtras/CDPRO.X32
+    1999-09-30 19:09:53        25088  xtras/FileIo.x32
+    1999-09-30 19:27:50        47834  dati/flash/1.swf
+    1999-09-30 19:27:51        20754  dati/flash/2.swf
+    1999-09-30 19:27:51        31802  dati/flash/3.swf
+    1999-09-30 19:27:51        28542  dati/flash/5.swf
+    1999-09-30 19:27:51        16472  dati/flash/8.swf
+    1999-09-30 19:27:52        14918  dati/flash/9.swf
+    1999-09-30 19:30:53     15321569  dati/menuDir7.dxr
+    1999-09-30 19:33:11      2674855  dati/video/I01web.mov
+
+--- wave 15 (7 files) ---
+    1999-10-04 20:29:36         2064  LEGGIMI.TXT
+    1999-10-04 21:13:53         2048  CDPLUS/INFO.CDP
+    1999-10-04 21:13:53        16508  PICTURES/JACKET01.00A
+    1999-10-04 21:13:53       123673  PICTURES/JACKET01.00J
+    1999-10-04 21:13:53        32972  PICTURES/JACKET01.00L
+    1999-10-04 21:13:53         7100  PICTURES/JACKET01.00P
+    1999-10-04 21:13:54          722  CDPLUS/SUB_INFO.en
+

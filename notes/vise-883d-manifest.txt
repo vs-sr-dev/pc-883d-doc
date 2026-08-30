@@ -1,0 +1,209 @@
+file            : 883/dati/install/883d.exe
+size            : 3811012 bytes
+pascal strings  : 1219 (length prefix >= 3, all bytes printable)
+
+=== path-shaped strings, in file order: 151 ===
+
+offset     string
+0000016A   STUB.exe
+00009C04   x8171062.dll
+0001D976   0\s
+00029AF7   vise32.dll
+0002E2F0   Italian.vlg
+0002F181   rebootnt.exe
+000304A0   ,/8PA
+00030D44   default.bmp
+000316DA   cache\art
+0003177C   cache\art\misc
+0003184C   cache\art\misc
+0003191C   cache\art\misc
+00031A0F   cache\art\misc
+00031AE8   cache\art
+00031B6F   cache\art\vrml.moltimedia.it-aw
+00031C0A   cache\art\vrml.moltimedia.it-aw\avatars
+00031CF2   cache\art\vrml.moltimedia.it-aw\avatars
+00031DDB   cache\art\vrml.moltimedia.it-aw
+00031EBC   cache\art\vrml.moltimedia.it-aw
+00031F9A   cache\art\vrml.moltimedia.it-aw
+00032078   cache\art\vrml.moltimedia.it-aw
+00032153   cache\art\vrml.moltimedia.it-aw
+000321F8   cache\art\vrml.moltimedia.it-aw\models
+000322E0   cache\art\vrml.moltimedia.it-aw\models
+000323CC   cache\art\vrml.moltimedia.it-aw\models
+000324B1   cache\art\vrml.moltimedia.it-aw\models
+00032591   cache\art\vrml.moltimedia.it-aw
+00032633   cache\art\vrml.moltimedia.it-aw\seqs
+00032717   cache\art\vrml.moltimedia.it-aw\seqs
+000327FC   cache\art\vrml.moltimedia.it-aw\seqs
+000328E1   cache\art\vrml.moltimedia.it-aw\seqs
+000329C6   cache\art\vrml.moltimedia.it-aw\seqs
+00032AA9   cache\art\vrml.moltimedia.it-aw\seqs
+00032B8D   cache\art\vrml.moltimedia.it-aw\seqs
+00032C72   cache\art\vrml.moltimedia.it-aw\seqs
+00032D5B   cache\art\vrml.moltimedia.it-aw\seqs
+00032E42   cache\art\vrml.moltimedia.it-aw\seqs
+00032F25   cache\art\vrml.moltimedia.it-aw\seqs
+00033008   cache\art\vrml.moltimedia.it-aw\seqs
+000330EE   cache\art\vrml.moltimedia.it-aw\seqs
+000331D1   cache\art\vrml.moltimedia.it-aw\seqs
+000332B9   cache\art\vrml.moltimedia.it-aw\seqs
+000333A2   cache\art\vrml.moltimedia.it-aw\seqs
+00033484   cache\art\vrml.moltimedia.it-aw\seqs
+00033566   cache\art\vrml.moltimedia.it-aw\seqs
+0003364A   cache\art\vrml.moltimedia.it-aw\seqs
+0003372E   cache\art\vrml.moltimedia.it-aw\seqs
+00033813   cache\art\vrml.moltimedia.it-aw\seqs
+000338F7   cache\art\vrml.moltimedia.it-aw\seqs
+000339DC   cache\art\vrml.moltimedia.it-aw\seqs
+00033AC1   cache\art\vrml.moltimedia.it-aw\seqs
+00033BA5   cache\art\vrml.moltimedia.it-aw\seqs
+00033C8A   cache\art\vrml.moltimedia.it-aw\seqs
+00033D6F   cache\art\vrml.moltimedia.it-aw\seqs
+00033E54   cache\art\vrml.moltimedia.it-aw\seqs
+00033F36   cache\art\vrml.moltimedia.it-aw\seqs
+00034016   cache\art\vrml.moltimedia.it-aw
+000340B6   cache\art\vrml.moltimedia.it-aw\sounds
+0003419C   cache\art\vrml.moltimedia.it-aw\sounds
+00034283   cache\art\vrml.moltimedia.it-aw\sounds
+0003436B   cache\art\vrml.moltimedia.it-aw\sounds
+00034452   cache\art\vrml.moltimedia.it-aw
+00034532   cache\art\vrml.moltimedia.it-aw
+0003460F   cache\art\vrml.moltimedia.it-aw
+000346AC   cache\art\vrml.moltimedia.it-aw\textures
+00034812   cache\property
+0003489F   cache\property\city
+00034970   cache\property\city
+00036549   %TargetDir%\aworld.exe
+00037ECF   Vw\
+0003806D   l/+
+000471B5   28.
+00061CD5   AD.x\HP
+0006E890   dyl/
+0007F6E0   wC/
+00084513   a/CH
+0009F18A   ,&/
+0009FB74   u/z5
+000BF31C   w/9z
+000E4656   ab/
+000E6EA2   ,u.
+000F32DF   /K 
+000FCCAB   /#A
+00106678   .;~
+001112F3   95o/
+0011F651   Jtc/@
+001247DE   _\z
+00127FA6   ._+V
+0012817D   cH\x
+00128B18   R.hK
+0014C2DC   =/P
+0017331C   0.Z
+001A6629   Z6/
+001A8418   o\WzyE
+001AD515   0/Gr
+001AF94C   Es\,
+001B9214   \63
+001CEABA   H\v9
+001DCF78   w/qP
+001DE1D4   ;,/
+001DF6BF   1LV80\
+001E22DA   .lb
+001E6702   .lc,
+001E680D   'A.
+001EEB8C   \//
+001EFCD6   .Ff
+00209E77   lg/(4
+0020DA3B   .(BJ
+00214B3E   h.&e
+002314EE   mO.o
+0023EABD   #k/
+00263BE6   1J\
+002713FE   .OqO
+002860A5   V~/y
+0028C053   W%/p
+002AF51B   %3\
+002B8848   s-.NMW~$
+002B8E80   \=B
+002BC4F6   /g8
+002CC94F   ma/
+002D44F9   d\Ka
+002E8B76   \r)
+002F15C4   G\ 
+0030629E   /;=
+003064DF   fx.
+0030FAF4   \Uk
+00313399   qh/)n
+003144F0   \Bsk
+003214F5   .d.E
+00321A6F   Mu/
+00330968   Jr\=)M
+00336039   /Sw
+0033AF55   (p.
+0033B40E   p/c
+0033BCC2   F$\P
+003462B6   E0/
+00346963   =\Q
+00349112   ac/
+0034BD6A   h)11.
+00352724   !.n)C
+00353035   -/eB
+003537DA   b~/
+0035C3F7   _R.#
+0035DB33   E\#
+0036F4CC   d6\
+0036FAEB   a.pl
+003705C7   1\~
+00382243   9sdO.
+00397DDF   \.1
+003994ED   (b.
+003A2265   \Va
+
+=== name/destination pairs, by adjacency ===
+(a pairing inferred from file order, not from a parsed record)
+
+%3\
+    W%/p
+0\s
+    x8171062.dll
+1J\
+    #k/
+1LV80\
+    ;,/
+1\~
+    a.pl
+=\Q
+    E0/
+AD.x\HP
+    28.
+E\#
+    _R.#
+Es\,
+    0/Gr
+F$\P
+    p/c
+Jr\=)M
+    Mu/
+\.1
+    9sdO.
+\//
+    'A.
+\=B
+    s-.NMW~$
+\Bsk
+    qh/)n
+\Uk
+    fx.
+\Va
+    (b.
+_\z
+    Jtc/@
+cH\x
+    ._+V
+cache\art
+    default.bmp
+d\Ka
+    ma/
+o\WzyE
+    Z6/
+
+distinct destinations: 22
+files placed         : 22

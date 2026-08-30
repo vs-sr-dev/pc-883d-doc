@@ -1,0 +1,180 @@
+==========================================================================
+883/dati/SLOT.DXR  container at 0
+==========================================================================
+--- XTRl  chunk 3617  1216 bytes
+       49  QuickTime Asset.x32
+      114  Flash Asset.x32
+      133  Flash Asset PPC
+      194  INETURL.X32
+      209  INetUrl PPC Xtra
+      271  NETFILE.X32
+      286  NetFile PPC Xtra
+      348  Netlingo.x32
+      364  NetLingo PPC Xtra
+      427  mix services.x32
+      447  Mix Services
+      505  Sound Import Export.x32
+      532  Sound Import Export
+      597  swadcmpr.x32
+      613  SWA Decompression PPC Xtra
+      685  SWASTRM.X32
+      700  SWA Streaming PPC Xtra
+      768  TextXtra.x32
+      784  TextXtra PPC
+      842  Text Asset.x32
+      860  TextAsset PPC
+      919  Font Xtra.x32
+      936  Font Xtra PPC
+      995  Font Asset.x32
+     1013  Font Asset PPC
+     1069  MacroMix.x32
+     1127  QT3Asset.X32
+     1143  QuickTime Asset
+     1200  DirectSound.x32
+
+--- VWFI  chunk 3612  147 bytes
+       75  Emanuele Belloni - 
+       96  Alessandro ciao - Moltimedia
+      126  E:\883\CD\dati\
+
+--- Cinf  chunk 3290  54 bytes
+
+--- Cinf  chunk 3531  54 bytes
+
+--- VERS  chunk 3619  124 bytes
+    hex: 00 02 00 0f 00 07 00 00 00 02 00 55 00 07 00 00 00 00 00 c6 00 07 00 00 00 02 00 55 00 07 00 00 00 00 00 c6 00 07 00 00 00 02 00 55 00 07 00 00 00 00 00 c6 00 07 00 00 00 02 00 55 00 07 00 00
+
+--- MCsL  chunk 3610  92 bytes
+       55  Internal
+       75  Script
+
+--- Sord  chunk 3611  1180 bytes
+
+--- VWLB  chunk 3615  98 bytes
+       37  <StartplayIntervistareInterwaitInterVideoskippatoMaxwaitVideo
+
+--- DRCF  chunk 3608  84 bytes
+       33  Jlh
+
+--- ccl   chunk 3289  18 bytes
+
+==========================================================================
+883/dati/VRMAC.DXR  container at 0
+==========================================================================
+--- XTRl  chunk 706  1278 bytes
+       49  QuickTime Asset.x32
+      110  RealVRXtra Authoring
+      176  INETURL.X32
+      191  INetUrl PPC Xtra
+      253  NETFILE.X32
+      268  NetFile PPC Xtra
+      330  Netlingo.x32
+      346  NetLingo PPC Xtra
+      409  mix services.x32
+      429  Mix Services
+      487  Sound Import Export.x32
+      514  Sound Import Export
+      579  swadcmpr.x32
+      595  SWA Decompression PPC Xtra
+      667  SWASTRM.X32
+      682  SWA Streaming PPC Xtra
+      750  TextXtra.x32
+      766  TextXtra PPC
+      824  Text Asset.x32
+      842  TextAsset PPC
+      901  Font Xtra.x32
+      918  Font Xtra PPC
+      977  Font Asset.x32
+      995  Font Asset PPC
+     1051  MacroMix.x32
+     1109  Flash Asset.x32
+     1128  Flash Asset PPC
+     1189  QT3Asset.X32
+     1205  QuickTime Asset
+     1262  DirectSound.x32
+
+--- VWFI  chunk 701  135 bytes
+       71  Eric Blanpied - Apple Computer
+      103  ema eee - ema
+      118  E:\883\CD\dati\
+
+--- Cinf  chunk 612  54 bytes
+
+--- VERS  chunk 708  28 bytes
+    hex: 00 02 00 03 00 07 00 00 00 02 00 55 00 07 00 00 00 00 00 c6 00 06 00 05 00 00 00 01
+
+--- MCsL  chunk 699  58 bytes
+       39  Internal
+
+--- Sord  chunk 700  328 bytes
+
+--- VWLB  chunk 704  51 bytes
+       26  Mona1Mona5Mona6Mona7Mona8
+
+--- DRCF  chunk 697  84 bytes
+
+--- cupt  chunk 682  40 bytes
+        9  Cue 1
+
+==========================================================================
+883/dati/menuDir7.dxr  container at 0
+==========================================================================
+--- XTRl  chunk 3013  1278 bytes
+       49  QuickTime Asset.x32
+      110  RealVRXtra Authoring
+      176  INETURL.X32
+      191  INetUrl PPC Xtra
+      253  NETFILE.X32
+      268  NetFile PPC Xtra
+      330  Netlingo.x32
+      346  NetLingo PPC Xtra
+      409  mix services.x32
+      429  Mix Services
+      487  Sound Import Export.x32
+      514  Sound Import Export
+      579  swadcmpr.x32
+      595  SWA Decompression PPC Xtra
+      667  SWASTRM.X32
+      682  SWA Streaming PPC Xtra
+      750  TextXtra.x32
+      766  TextXtra PPC
+      824  Text Asset.x32
+      842  TextAsset PPC
+      901  Font Xtra.x32
+      918  Font Xtra PPC
+      977  Font Asset.x32
+      995  Font Asset PPC
+     1051  MacroMix.x32
+     1105  DirectSound.x32
+     1166  Flash Asset.x32
+     1185  Flash Asset PPC
+     1246  QT3Asset.X32
+     1262  QuickTime Asset
+
+--- VWFI  chunk 3008  158 bytes
+       75  Eric Blanpied - Apple Computer
+      107  Alessandro ciao - Moltimedia
+      137  E:\883\CD\dati\
+
+--- Cinf  chunk 2632  54 bytes
+
+--- Cinf  chunk 2915  54 bytes
+
+--- VERS  chunk 3015  52 bytes
+    hex: 00 02 00 06 00 07 00 00 00 02 00 55 00 07 00 00 00 00 00 c6 00 07 00 00 00 02 00 55 00 07 00 00 00 00 00 c6 00 07 00 00 00 02 00 55 00 06 00 05 00 00 00 01
+
+--- MCsL  chunk 3006  92 bytes
+       55  Internal
+       75  Script
+
+--- Sord  chunk 3007  1368 bytes
+
+--- VWLB  chunk 3011  174 bytes
+      125  0RicPNEsciFOTOMenuMonacoTokyoFineNotte883dTiscali
+
+--- DRCF  chunk 3004  84 bytes
+       63  <] =
+
+--- cupt  chunk 2712  40 bytes
+        9  Cue 1
+

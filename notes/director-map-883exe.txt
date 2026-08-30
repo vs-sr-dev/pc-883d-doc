@@ -1,0 +1,48 @@
+embedded Director containers found: 1
+    [0] offset 2585248      magic XFIR codec 39VM
+
+file            : 883/883.exe
+container at    : offset 2585248
+magic           : XFIR  (little-endian lengths, tags byte-reversed)
+declared length : 53444  (file has 53456 bytes from that offset)
+codec tag       : MV93
+imap entries    : 1   file version field: 1406
+mmap at         : offset 2585292
+mmap props/entry: 24 / 20 bytes
+mmap used/max   : 164 / 202
+
+=== chunk census by tag ===
+tag        count          bytes    share
+-------- ------- -------------- --------
+BITD           1          29286   55.35%
+FXmp           1           6699   12.66%
+XMED           3           4705    8.89%
+mmap           1           4064    7.68%
+Lscr          11           2062    3.90%
+CASt          23           1624    3.07%
+VWSC           1           1248    2.36%
+XTRl           1           1155    2.18%
+KEY*           1            372    0.70%
+Fmap           1            318    0.60%
+Lnam           1            273    0.52%
+Lctx           1            240    0.45%
+VWFI           1            163    0.31%
+STXT           3            124    0.23%
+Sord           1            112    0.21%
+CAS*           1             92    0.17%
+DRCF           1             84    0.16%
+MCsL           1             58    0.11%
+FCOL           1             56    0.11%
+Cinf           1             54    0.10%
+SCRF           2             48    0.09%
+VERS           1             28    0.05%
+imap           1             24    0.05%
+VWLB           1             24    0.05%
+free          99              0    0.00%
+junk           3              0    0.00%
+-------- ------- -------------- --------
+TOTAL        163          52913  100.00%
+
+entry 0 (the outer container) declares 53444 bytes and is excluded above.
+free/junk entries : 102 of 163 (62.6% of the map is dead space)
+chunk bytes + headers: 53401 of 53456 file bytes (99.90%)

@@ -1,0 +1,48 @@
+referenced name                verdict   resolves to
+------------------------------ --------- ----------------------------------------
+.swf                           ABSENT    
+883mach.mov                    CASE      dati/video/883mach.Mov
+closeie.EXE                    CASE      dati/install/win32/it/bin/closeie.exe
+dati\install\qtime30.exe       EXACT     dati/install/qtime30.exe
+dati\MenuDir7.dir              ABSENT    
+H883D1.Mov                     BASENAME  dati/video/H883D1.Mov
+H883D2.mov                     CASE      dati/video/H883D2.Mov
+H883D3.mov                     CASE      dati/video/H883D3.Mov
+Hexit.mov                      CASE      dati/video/Hexit.Mov
+Hfoto.mov                      CASE      dati/video/Hfoto.Mov
+HIntro.mov                     CASE      dati/video/HIntro.Mov
+Hpuls.mov                      CASE      dati/video/Hpuls.Mov
+I01web.mov                     BASENAME  dati/video/I01web.mov
+I02tras.mov                    BASENAME  dati/video/I02tras.mov
+I03bar.mov                     BASENAME  dati/video/I03bar.mov
+I04canz.mov                    BASENAME  dati/video/I04canz.mov
+I05timid.mov                   BASENAME  dati/video/I05timid.mov
+I06mill.mov                    BASENAME  dati/video/I06mill.mov
+ICWCONN1.EXE                   ABSENT    
+ie.exe                         BASENAME  dati/install/win32/ie.exe
+install:ie45.sea               BASENAME  dati/install/ie45.sea
+install\883d.exe               BASENAME  dati/install/883d.exe
+install\cdsetup.exe            BASENAME  dati/install/cdsetup.exe
+Monaco01.jpg                   CASE      dati/Vrmedia/Monaco01.JPG
+Monaco05.jpg                   CASE      dati/Vrmedia/Monaco05.JPG
+Monaco06.jpg                   CASE      dati/Vrmedia/Monaco06.JPG
+monaco07.jpg                   CASE      dati/Vrmedia/monaco07.JPG
+monaco08.jpg                   CASE      dati/Vrmedia/monaco08.JPG
+monazz.mov                     CASE      dati/video/monAzz.mov
+monGia.mov                     BASENAME  dati/video/monGia.mov
+monVer.mov                     BASENAME  dati/video/monVer.mov
+null.swf                       BASENAME  dati/flash/null.swf
+pref883CD.txt                  ABSENT    
+runisp32.exe                   BASENAME  dati/install/win32/it/bin/runisp32.exe
+video1.mov                     ABSENT    
+video2.mov                     ABSENT    
+vr.exe                         CASE      dati/VR.EXE
+
+names checked : 37
+  EXACT       1
+  CASE        15
+  BASENAME    15
+  ABSENT      6
+
+A CASE verdict is a reference that works on every filesystem this
+disc was ever run on and fails on any case-sensitive one.

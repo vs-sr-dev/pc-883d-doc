@@ -1,0 +1,106 @@
+file            : 883/dati/VRMAC.DXR
+container at    : offset 0
+magic           : XFIR  (little-endian lengths, tags byte-reversed)
+declared length : 930316  (file has 930324 bytes from that offset)
+codec tag       : MV93
+imap entries    : 1   file version field: 1406
+mmap at         : offset 44
+mmap props/entry: 24 / 20 bytes
+mmap used/max   : 712 / 1021
+
+=== Lnam chunk 613: 93 names ===
+    0  exitFrame
+    1  rollme
+    2  frame
+    3  go
+    4  rollOver
+    5  canale
+    6  mouseUp
+    7  updateStage
+    8  startTimer
+    9  puppetSound
+   10  play
+   11  xx
+   12  previous
+   13  next
+   14  quit
+   15  mouseDown
+   16  speedGiro
+   17  gSceneLoaded
+   18  member
+   19  GetProperty
+   20  gMapXtra
+   21  result
+   22  SetProperty
+   23  tempOrientation
+   24  tempYaw
+   25  verso
+   26  startGiro
+   27  SceneLoaded
+   28  BeginInteraction
+   29  ContinueInteraction
+   30  new
+   31  xtra
+   32  fileName
+   33  playerInstance
+   34  gFrame
+   35  mouseH
+   36  gMouseAnchorX
+   37  mouseV
+   38  gMouseAnchorY
+   39  gStartLeft
+   40  gStartTop
+   41  gStartRight
+   42  gStartBottom
+   43  objName
+   44  startCoords
+   45  integer
+   46  gXRes
+   47  gYRes
+   48  bottom
+   49  right
+   50  left
+   51  top
+   52  newMouseAnchorX
+   53  newMouseAnchorY
+   54  stopMovie
+   55  SceneDrawn
+   56  startMovie
+   57  MouseOverLizard
+   58  gTutorialXtra
+   59  gReadyToCallXtra
+   60  gYaw
+   61  nodeName
+   62  gHaveText
+   63  gLizardText
+   64  eventName
+   65  eventIn
+   66  gOldYaw
+   67  GenerateEvent
+   68  xxx
+   69  rollme2
+   70  return
+   71  EnterVista
+   72  EndInteraction
+   73  gtempOrientation
+   74  name
+   75  default
+   76  format
+   77  string
+   78  comment
+   79  enterFrame
+   80  puppetSprite
+   81  gPresentaMovie
+   82  dummyOr
+   83  machineType
+   84  dummyOrStart
+   85  __
+   86  namePPC
+   87  nameW32
+   88  net
+   89  type
+   90  netlib
+   91  package
+   92  info
+
+names read: 93 of 93 declared

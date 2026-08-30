@@ -1,0 +1,381 @@
+file            : 883/dati/SLOT.DXR
+container at    : offset 0
+magic           : XFIR  (little-endian lengths, tags byte-reversed)
+declared length : 6053226  (file has 6053234 bytes from that offset)
+codec tag       : MV93
+imap entries    : 1   file version field: 1406
+mmap at         : offset 44
+mmap props/entry: 24 / 20 bytes
+mmap used/max   : 3624 / 5166
+
+=== Lscr chunks: 88 ===
+total bytecode bytes : 33148
+handlers, total      : 75
+largest script       : 3960 bytes
+
+literal tables self-consistent (off + 8*count == dataOff): 88 of 88
+string-literal data bytes : 2330
+
+id         bytes  hndlr  props  globs  literals  strings
+3292          92      0      0      0         0        0
+3293          92      0      0      0         0        0
+3294        1344      1      0      0        40       40
+3295         178      1      0      0         0        0
+3296         154      1      0      0         0        0
+3297         152      1      0      0         0        0
+3298          92      0      0      0         0        0
+3299          92      0      0      0         0        0
+3300         386      1      0      0         0        0
+3301          92      0      0      0         0        0
+3302          92      0      0      0         0        0
+3303          92      0      0      0         0        0
+3304         520      1      0      0         1        1
+3305         206      1      0      0         1        1
+3533          92      0      0      0         0        0
+3534         628      1      0      0         5        5
+3535        2570      2      0      0        29       29
+3536         162      1      0      0         0        0
+3537         196      1      0      0         1        1
+3538         212      1      0      0         1        1
+3539         166      1      0      0         1        1
+3540         140      1      0      0         0        0
+3541         380      1      0      0         3        3
+3542         254      1      0      0         1        1
+3543         254      1      0      0         0        0
+3544         448      1      0      0         0        0
+3545         214      1      0      0         0        0
+3546          92      0      0      0         0        0
+3547        1686      3      0      0        33       33
+3548        1778      2      0      0        23       23
+3549         254      1      0      0         1        1
+3550         586      1      0      0         1        1
+3551         250      1      0      0         1        1
+3552         474      1      0      0         6        6
+3553         768      1      0      0        10       10
+3554         520      1      0      0        11       11
+3555         150      1      0      0         0        0
+3556         472      1      0      0         8        8
+3557         150      1      0      0         0        0
+3558         188      1      0      0         1        1
+3559         598      1      0      0         9        9
+3560         178      1      0      0         0        0
+3561         392      1      0      0         0        0
+3562         178      1      0      0         0        0
+3563         170      1      0      0         0        0
+3564         166      1      0      0         0        0
+3565         160      1      0      0         0        0
+3566         218      1      0      0         0        0
+3567         152      1      0      0         0        0
+3568          92      0      0      0         0        0
+3569         276      1      0      0         0        0
+3570         254      1      0      0         1        1
+3571          92      0      0      0         0        0
+3572         306      1      0      0         4        4
+3573         350      1      0      0         0        0
+3574         388      1      0      0         0        0
+3575         222      1      0      0         0        0
+3576         208      1      0      0         0        0
+3577         352      1      0      0         4        4
+3578         266      1      0      0         0        0
+3579         362      1      0      0         3        3
+3580         274      1      0      0         3        3
+3581         334      1      0      0         0        0
+3582         276      2      0      0         0        0
+3583         226      1      0      0         2        2
+3584         166      1      0      0         0        0
+3585         200      1      0      0         0        0
+3586         496      3      0      0         0        0
+3587         152      1      0      0         0        0
+3588         306      1      0      0         4        4
+3589         306      1      0      0         4        4
+3590         812      1      0      0         7        7
+3591        1020      1      0      0        10       10
+3592         216      1      0      0         0        0
+3593          92      0      0      0         0        0
+3594         174      1      0      0         0        0
+3595          92      0      0      0         0        0
+3596         240      1      0      0         0        0
+3597         420      1      0      0         0        0
+3598         694      1      0      0        11       11
+3599          92      0      0      0         0        0
+3600          92      0      0      0         0        0
+3601          92      0      0      0         0        0
+3602          92      0      0      0         0        0
+3603          92      0      0      0         0        0
+3604          92      0      0      0         0        0
+3605          92      0      0      0         0        0
+3606        3960      1      0      0       321        0
+
+=== literal pools ===
+--- Lscr 3294 (40 literals)
+    \
+    :
+    track
+    flash
+    .swf
+    track
+    flash
+    .swf
+    null
+    flash
+    null.swf
+    null
+    flash
+    null.swf
+    monazz.mov
+    monVer.mov
+    monGia.mov
+    video1.mov
+    video2.mov
+    883mach.mov
+    I01web.mov
+    I02tras.mov
+    I03bar.mov
+    I04canz.mov
+    I05timid.mov
+    I06mill.mov
+    monAzz
+    monVer
+    monGia
+    video1
+    video2
+    Hmac
+    Int1
+    Int2
+    Int3
+    Int4
+    Int5
+    Int6
+    movie
+    movie
+--- Lscr 3304 (1 literals)
+    I
+--- Lscr 3305 (1 literals)
+    :
+--- Lscr 3534 (5 literals)
+    CHIUSA
+    1
+    00
+    Mx
+    Tr
+--- Lscr 3535 (29 literals)
+    CHIUDI
+    leva1
+    leva2
+    001
+    001
+    002
+    Tr1
+    Tr2
+    Tr3
+    Tr4
+    Tr5
+    Tr6
+    Tr7
+    Tr8
+    Tr9
+    Tr10
+    Mx1
+    Mx2
+    Mx3
+    Mx4
+    Mx5
+    Mx6
+    
+    score
+    
+    giro
+    giro
+    giro
+    errore
+--- Lscr 3537 (1 literals)
+    loopWin
+--- Lscr 3538 (1 literals)
+    soldi
+--- Lscr 3539 (1 literals)
+    play
+--- Lscr 3541 (3 literals)
+    Tr
+    Mx
+    00
+--- Lscr 3542 (1 literals)
+    t
+--- Lscr 3547 (33 literals)
+    00?
+    00?
+    Mx?
+    Mx?
+    Mx?
+    Mx?
+    Mx?
+    Mx?
+    Tr?
+    Tr?
+    Tr?
+    Tr?
+    Tr?
+    Tr?
+    Tr?
+    Tr?
+    Tr?
+    Tr?
+    Mx
+    Mx
+    Tr
+    Tr
+    001
+    002
+    002
+    001
+    
+    NO
+    
+    00
+    Mx
+    Tr
+    NO
+--- Lscr 3548 (23 literals)
+    000
+    Tr1
+    Tr2
+    Tr3
+    Tr4
+    Tr5
+    Tr6
+    Tr7
+    Tr8
+    Tr9
+    Tr10
+    Mx1
+    Mx2
+    Mx3
+    Mx4
+    Mx5
+    8831
+    8832
+    8833
+    8834
+    
+    score
+    
+--- Lscr 3549 (1 literals)
+    I
+--- Lscr 3550 (1 literals)
+    B
+--- Lscr 3551 (1 literals)
+    B
+--- Lscr 3552 (6 literals)
+    t
+    I
+    B
+    CHIUSA
+    CHIUDI
+    CHIUDI
+--- Lscr 3553 (10 literals)
+    currTrack
+    
+    trackTime
+    
+    posizione
+    
+    status
+    
+    1
+    1
+--- Lscr 3554 (11 literals)
+    cdPro
+    durata
+    
+    tracks
+    
+    trackList
+    
+    trackList
+    trackList
+    :
+    
+--- Lscr 3556 (8 literals)
+    currTrack
+    
+    trackTime
+    
+    posizione
+    
+    status
+    
+--- Lscr 3558 (1 literals)
+    trackPlay
+--- Lscr 3559 (9 literals)
+    t
+    play
+    CHIUDI
+    I
+    intervista
+    CHIUDI
+    B
+    video
+    CHIUDI
+--- Lscr 3570 (1 literals)
+    t
+--- Lscr 3572 (4 literals)
+    CHIUDI
+    Ric
+    menuDir7
+    Start
+--- Lscr 3577 (4 literals)
+    I
+    waitInter
+    Intervista
+    reInter
+--- Lscr 3579 (3 literals)
+    B
+    waitVideo
+    video
+--- Lscr 3580 (3 literals)
+    t
+    I
+    B
+--- Lscr 3583 (2 literals)
+    Ric
+    menuDir7
+--- Lscr 3588 (4 literals)
+    CHIUDI
+    Ric
+    menuDir7
+    Start
+--- Lscr 3589 (4 literals)
+    CHIUDI
+    Ric
+    menuDir7
+    Start
+--- Lscr 3590 (7 literals)
+    win
+    Tr
+    Mx
+    00
+    1
+    FileIO
+    X11-111111-1111111111
+--- Lscr 3591 (10 literals)
+    track1
+    track2
+    track3
+    track4
+    track5
+    track6
+    track7
+    track8
+    track9
+    track10
+--- Lscr 3598 (11 literals)
+    t
+    track1
+    track2
+    track3
+    track4
+    track5
+    track6
+    track7
+    track8
+    track9
+    track10

@@ -1,0 +1,49 @@
+file            : 883/dati/install/883d.exe
+size            : 3811012 bytes
+e_lfanew        : 0x80
+format          : NE (16-bit New Executable)
+linker version  : 5.60
+target OS       : 2 Windows
+expected Windows: 3.10
+flags           : 0x0302  MULTIPLEDATA
+segments        : 3   module refs: 3   movable entries: 1
+segment align   : 1 << 4 = 16 bytes
+auto data seg   : 3   heap 1024   stack 16384
+entry CS:IP     : 0001:3F3A
+initial SS:SP   : 0003:0000
+header CRC      : 0x00000000
+
+resident name table (first entry is the module name): 2 entries
+    ord 0     VISESTUB
+    ord 1     ___EXPORTEDSTUB
+
+non-resident name table (first entry is the module DESCRIPTION): 1 entries
+    ord 0     STUB.exe
+
+imported modules: 3
+    KERNEL
+    GDI
+    USER
+
+segment table   : 3 segments, 101522 bytes of code/data total
+                  that is 2.6639 % of the file
+#      sector   file off   length flags
+1          28        448    33800 0x0D50 MOVEABLE|PRELOAD|RELOCINFO
+2           0          0    65536 0x0C51 DATA|MOVEABLE|PRELOAD
+3        2200      35200     2186 0x0D51 DATA|MOVEABLE|PRELOAD|RELOCINFO
+
+last segment ends at byte 65536; the file is 3811012 bytes.
+bytes after the last segment: 3745476  (98.2804 % of the file)
+
+resource table  : alignment shift 4 (16 bytes), 4 type blocks
+    type GROUP_ICON     1 entries
+        id 102    offset 37472      length 32
+    type BITMAP         1 entries
+        id 26567  offset 37504      length 1520
+    type STRING         1 entries
+        id 1      offset 39024      length 128
+    type ICON           1 entries
+        id 1      offset 39152      length 752
+
+entry table     : offset 0xE1, 9 bytes
+    01 ff 01 cd 3f 01 cc 45 00

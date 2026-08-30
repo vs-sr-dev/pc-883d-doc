@@ -1,0 +1,125 @@
+0000004D  !This program cannot be run in DOS mode.
+000001DF  `.rdata
+00000207  @.data
+00000257  @.reloc
+00000818  t.Uhr0
+00001224  nVWj@Y3
+000024E7  YYuYj:
+00003A54  $SDLD=
+0000454E  IsDBCSLeadByte
+00004560  GetWindowsDirectoryA
+00004578  OpenFile
+00004584  _lclose
+0000458E  _hread
+00004598  _llseek
+000045A2  _hwrite
+000045AC  GetLastError
+000045BC  GetCurrentDirectoryA
+000045D4  GetTempPathA
+000045E4  GetFileAttributesA
+000045FA  MultiByteToWideChar
+00004610  CloseHandle
+0000461E  CreateFileA
+0000462C  CreateDirectoryA
+00004640  DeleteFileA
+0000464E  RemoveDirectoryA
+00004662  FindClose
+0000466E  FindNextFileA
+0000467E  FindFirstFileA
+00004690  MoveFileA
+0000469C  SetEndOfFile
+000046AC  SetFilePointer
+000046BC  KERNEL32.dll
+000046CC  GetActiveWindow
+000046DC  USER32.dll
+000046EA  GetOpenFileNameA
+000046FE  GetSaveFileNameA
+00004710  comdlg32.dll
+00004720  CoCreateInstance
+00004732  ole32.dll
+0000473E  strcpy
+00004748  memcpy
+00004752  strcmp
+0000475C  strncpy
+00004766  memset
+00004770  strchr
+0000477A  strcat
+00004784  strlen
+0000478E  _stricmp
+0000479A  toupper
+000047A4  _splitpath
+000047B2  _fullpath
+000047C4  MSVCRT.dll
+000047DA  _initterm
+000047E6  malloc
+000047F0  _adjust_fdiv
+0000485A  FILEIO.x32
+00004865  DllCanUnloadNow
+00004875  DllGetClassForm
+00004885  DllGetClassInfo
+00004895  DllGetClassObject
+000048A7  DllGetInterface
+00004A14  All Files
+00004A24  The FileSupport Xtra is required by the FileIO Xtra. Please place it in your Xtras folder and restart Director.
+00004A9C  Bad file name
+00004AAC  I/O Error
+00004AB8  Volume not found
+00004ACC  Volume full
+00004AD8  File directory full
+00004AF0  Memory allocation failure
+00004B0C  Unknown error
+00004B1C  File not open
+00004B2C  Too many files open
+00004B40  File not found
+00004B50  No such drive
+00004B60  No disk in drive
+00004B74  File is opened write-only
+00004B90  File is opened read-only
+00004BAC  File already exists
+00004BC0  Instance has an open file
+00004BDC  Directory not found
+00004BFC  FileIO for Director 7.0.2.r85 (May 23 1999)
+00004C28  xtra fileio -- CH 18apr97
+00004C42  new object me -- create a new child instance
+00004C6F  -- FILEIO --
+00004C7C  fileName object me -- return fileName string of the open file
+00004CBA  status object me -- return the error code of the last method called
+00004CFE  error object me, int error -- return the error string of the error
+00004D41  setFilterMask object me, string mask -- set the filter mask for dialogs
+00004D89  openFile object me, string fileName, int mode -- opens named file. valid modes: 0=r/w 1=r 2=w
+00004DE7  closeFile object me -- close the file
+00004E0D  displayOpen object me -- displays an open dialog and returns the selected fileName to lingo
+00004E69  displaySave object me, string title, string defaultFileName -- displays save dialog and returns selected fileName to lingo
+00004EE4  createFile object me, string fileName -- creates a new file called fileName
+00004F30  setPosition object me, int position -- set the file position
+00004F6D  getPosition object me -- get the file position
+00004F9C  getLength object me -- get the length of the open file
+00004FD3  writeChar object me, string theChar -- write a single character (by ASCII code) to the file
+0000502F  writeString object me, string theString -- write a null-terminated string to the file
+00005085  readChar object me -- read the next character of the file and return it as an ASCII code value
+000050E4  readLine object me -- read the next line of the file (including the next RETURN) and return as a string
+0000514C  readFile object me -- read from current position to EOF and return as a string
+0000519B  readWord object me -- read the next word of the file and return it as a string
+000051EA  readToken object me, string skip, string break -- read the next token and return it as a string
+0000524A  getFinderInfo object me -- get the finder info for the open file (Mac Only)
+00005296  setFinderInfo object me, string attributes -- set the finder info for the open file (Mac Only)
+000052F5  delete object me -- deletes the open file
+0000531F  + version xtraRef -- display fileIO version and build information in the message window
+00005377  * getOSDirectory -- returns the full path to the Mac System Folder or Windows Directory
+000053D0  msgTable
+000053DC  0123456789ABCDEF
+00005E37  3O3f3v3{3
+00005E51  4#454<4
+00005E8F  8#8'8+8H8M8a8
+00005EB1  :$:+:T:[:b:i:p:w:~:
+00005EDC  .0j2@4
+00005EF5  ;M;V;];a;g;k;q;u;{;
+00005F41  2"3L4S4{4
+00005F53  486C6L6}6
+00005F65  7J7f7s7
+00005F81  :H;[;g;q;~;
+00005FB7  0J0P0V0\0b0h0n0t0
+00005FE3  1%131<1c1
+00005FFC  H7L7P7T7X7\7`7d7h7l7p7t7x7
+
+# 883/xtras/FileIo.x32: 123 runs printed, min length 6, high bytes rejected, 0 length-prefixed
